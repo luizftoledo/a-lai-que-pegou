@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-30",
+  "checked_at": "2026-11-30T08:04:38+00:00",
+  "status": "bloqueio_temporario_fontes",
+  "published": false,
+  "email_sent": false,
+  "carousel_status": "não produzido: depende de edição publicada e validada",
+  "last_valid_edition": "https://luizftoledo.github.io/a-lai-que-pegou/edicoes/2026-11-23.html",
+  "sources": [
+    {
+      "format": "csv",
+      "url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "last_modified": "Sun, 29 Nov 2026 03:05:55 GMT",
+      "sha256_zip": "16d253ea8e5124a2e047640ce79e81aa6110110d88940087075e63d9b4324be5",
+      "file": "20261128_Pedidos_csv_2026.csv",
+      "uncompressed_bytes": 716,
+      "request_rows": 0,
+      "observation": "Somente cabeçalho, sem registros."
+    },
+    {
+      "format": "xml",
+      "url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_xml_2026.zip",
+      "last_modified": null,
+      "sha256_zip": "6f131ba340780ce48a0bbc8185404821294ef956585fe4d20e369427a1a39138",
+      "file": "20261128_Pedidos_xml_2026.xml",
+      "uncompressed_bytes": 2,
+      "request_rows": 0,
+      "observation": "Arquivo com 2 bytes; sem registros de pedidos."
+    }
+  ],
+  "api": {
+    "url": "https://api-laibr.cgu.gov.br/publico/busca/pedidos/9883456",
+    "result": "HTTP 403 Forbidden; não foi obtido texto de pedido/resposta"
+  },
+  "informabr": {
+    "url": "https://informabr.cgu.gov.br/erro-rede",
+    "method": "navegador cloud; busca fiscalização, uma recarga de recuperação",
+    "result": "Sistema temporariamente indisponível. No momento, não foi possível estabelecer comunicação com o sistema",
+    "classification": "Indisponibilidade do serviço informada pelo próprio portal, sem evidência de bloqueio antibot."
+  },
+  "precedents": {
+    "url": "https://buscaprecedentes.cgu.gov.br/",
+    "result": "HTTP 403 na abertura pela busca web. Nenhum parecer novo validado nesta rodada."
+  },
+  "gmail": {
+    "checked_sent": true,
+    "query": "in:sent \"A LAI que pegou\" after:2026/11/22",
+    "latest_found": "2026-11-23",
+    "message_id": "1a2079048747af72",
+    "sent_today": false
+  },
+  "editorial_result": "Não foi possível pesquisar e validar cinco achados com pedidos/respostas completos nesta rodada. A tabela vazia é uma falha da fonte, não evidência de ausência de pedidos ou de pautas. Não foi concluída a triagem editorial ampla. Não reutilizar a triagem antiga como se fosse nova.",
+  "preserved": [
+    "Edições anteriores e última edição válida",
+    "data/candidatos.json anterior",
+    "docs/assets/capa-lai.gif"
+  ],
+  "changes": [
+    "Detecção de tabela de pedidos vazia antes de sobrescrever a triagem anterior."
+  ],
+  "publication_gate": "Não gerar issues/2026-11-30.json nem fontes, email ou cards de edição inexistente.",
+  "automation": "Mantida: o próprio portal descreve indisponibilidade temporária.",
+  "alternative_statistics": {
+    "url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR/Pedidos_csv_2026.zip",
+    "last_modified": "Mon, 30 Nov 2026 01:26:58 GMT",
+    "file": "20261129_Pedidos_csv_2026.csv",
+    "uncompressed_bytes": 96721802,
+    "result": "ZIP estatístico disponível, mas o cabeçalho não contém DetalhamentoSolicitacao nem Resposta. Não substitui a base textual exigida."
+  }
+}

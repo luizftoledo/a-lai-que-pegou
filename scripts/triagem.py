@@ -117,9 +117,10 @@ def main():
 
     publicados = ja_publicados()
     candidatos, recursos, ids = [], [], set()
-    total_janela, mais_recente = 0, ""
+    total_janela, total_pedidos, mais_recente = 0, 0, ""
     for zip_path, _ in fontes:
         for d in linhas(zip_path, "_Pedidos_csv"):
+            total_pedidos += 1
             resp_em = iso(d["DataResposta"])
             mais_recente = max(mais_recente, resp_em)
             if not (inicio <= resp_em <= hoje.isoformat()):
@@ -176,6 +177,12 @@ def main():
         c["pontos_triagem"] += 2 if c["anexos_resposta"] else 0
     candidatos.sort(key=lambda c: (-c["pontos_triagem"], -len(c["resposta"])))
     recursos.sort(key=lambda r: r["data_decisao"], reverse=True)
+
+    if not total_pedidos:
+        print("FALHA: o ZIP oficial não contém registros na tabela de pedidos. "
+              "A triagem anterior foi preservada; isso não significa ausência de pedidos respondidos.",
+              file=sys.stderr)
+        return 1
 
     atraso = (hoje - date.fromisoformat(mais_recente)).days if mais_recente else 999
     velha = atraso > FONTE_VELHA_DIAS
