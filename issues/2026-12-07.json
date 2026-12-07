@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-07",
+  "headline": "Mais de 10 mil pedidos habilitados do Auxílio Reconstrução seguem pendentes no RS",
+  "deck": "O saldo do Auxílio Reconstrução no Rio Grande do Sul, a comprovação nos leilões do Eco Invest, dois recortes de verbas da educação e o estágio da desapropriação em Marabá.",
+  "items": [
+    {
+      "headline": "Mais de 10 mil pedidos habilitados do Auxílio Reconstrução seguem pendentes no RS",
+      "summary": "O Ministério da Integração e do Desenvolvimento Regional informou em 26 de novembro que ainda havia 10.297 requerimentos habilitados pendentes no portal do Auxílio Reconstrução, criado para famílias atingidas pelas enchentes de 2024. O balanço do órgão registra 394.511 benefícios pagos, de R$ 5.100 por família, e não dá data de encerramento. Há também demandas judiciais cujo total a pasta diz não conseguir estimar.",
+      "why_now": "A resposta dá um balanço recente para acompanhar a fila no fechamento de 2026, mais de dois anos depois das enchentes.",
+      "pitch": "Pedir a data de corte do saldo, a fila por município e a etapa que falta em cada caso. Cruzar o extrato com novas ordens de pagamento para separar atrasos de outras pendências.",
+      "evidence": "Item 2.3, despachos SEI 7139758 e 7131847: 394.511 benefícios pagos, R$ 2.012.006.100 no total; 10.297 requerimentos habilitados pendentes; sem previsão de encerramento.",
+      "attachment_review": "O link de Anexo.zip retornou a página HTML do portal em duas tentativas, sem o ZIP. A contagem e as ressalvas estão no texto da resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11882812",
+      "protocol": "59009.000889/2026-35",
+      "response_date": "2026-11-26",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 1,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Benefício para famílias afetadas em vários municípios do estado.",
+          "efeito": "Pagamento emergencial diretamente no orçamento familiar.",
+          "solidez": "Saldo exato e total pago constam da resposta da Defesa Civil.",
+          "atualidade": "Balanço recente para acompanhamento de política de reconstrução em curso.",
+          "clareza": "Uma frase distingue pedidos habilitados pendentes e pagamentos."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/mdr/pt-br/noticias-midr/midr-alerta-para-o-golpe-do-auxilio/",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-07/11882812.html"
+    },
+    {
+      "headline": "Tesouro ainda não recebeu comprovação de captação externa em três leilões do Eco Invest",
+      "summary": "Em 3 de dezembro, o Tesouro disse que ainda não havia recebido comprovação de captação externa dos bancos nos leilões 3 a 5 do Eco Invest Brasil, que estavam em fase de contratos e primeiros desembolsos. A pasta explicou que os cerca de R$ 63 bilhões do monitor correspondiam ao potencial de captação dos quatro primeiros leilões, e não a dinheiro já captado. A ausência de comprovação no Tesouro não demonstra que não tenha havido captação.",
+      "why_now": "O quinto leilão foi homologado em outubro. Dezembro fecha o período que será coberto pelo primeiro relatório do leilão inicial, cujo prazo de entrega foi prorrogado para junho de 2027.",
+      "pitch": "Pedir a série por banco e leilão com data de desembolso, comprovação parcial, asseguração e entrega final. Conferir o que cada instituição já anunciou e se esses anúncios correspondem à mesma definição usada pelo Tesouro.",
+      "evidence": "A resposta de 03/12 registra que o monitor de R$ 63 bilhões cobria o potencial dos leilões 1 a 4 e que até essa data não foi recebida nenhuma comprovação de mobilização externa dos leilões 3 a 5.",
+      "attachment_review": "Os links da planilha de mobilização e do relatório anual retornaram HTML em duas tentativas. Não foram usados valores por banco nem informações exclusivas dos anexos.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12064352",
+      "protocol": "18800.182013/2026-85",
+      "response_date": "2026-12-03",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "Interessa ao mercado de financiamento de projetos ambientais no país.",
+          "efeito": "Permite acompanhar a execução de política federal de grande volume.",
+          "solidez": "Resposta discrimina exatamente quais leilões ainda não tinham comprovação recebida.",
+          "atualidade": "Primeiro período de prestação de contas fecha em dezembro de 2026.",
+          "clareza": "A distinção entre promessa e comprovação pode ser explicada pelo valor do monitor."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/5o-leilao-do-eco-invest-brasil-recebe-demanda-de-r-181-bilhoes-e-tem-resultado-homologado",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-07/12064352.html"
+    },
+    {
+      "headline": "MEC detalha como dividiu R$ 120 milhões para alimentação na rede federal",
+      "summary": "A verba extra foi dividida entre 41 instituições. Segundo o MEC, a fórmula deu metade do peso às matrículas presenciais, um terço à participação de cada instituição na matriz de assistência estudantil e um sexto ao índice de diversidade e inclusão. Ao Instituto Federal de Minas Gerais couberam R$ 2.812.663,08. Esse valor é distribuição orçamentária, não confirmação de pagamento ou de refeições servidas.",
+      "why_now": "No fim do ano letivo, a fórmula permite comparar o anúncio de março com a distribuição por instituição e a execução registrada no orçamento.",
+      "pitch": "Pedir as três notas da fórmula e o valor por campus. Comparar o gasto efetivo com o número de alunos atendidos e procurar campi onde ainda não há restaurante.",
+      "evidence": "O MEC informa peso 3 para matrículas presenciais, 2 para a participação na matriz de assistência estudantil e 1 para o índice de diversidade e inclusão. Total de R$ 120.000.000 para 41 instituições, dos quais R$ 2.812.663,08 para o IFMG.",
+      "attachment_review": "Os links das duas planilhas e da Nota Técnica 67/2026 retornaram HTML em duas tentativas. Fórmula, total e valor do IFMG estão no corpo da resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11999236",
+      "protocol": "23546.152643/2026-13",
+      "response_date": "2026-11-27",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 1,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "A distribuição cobre 41 instituições de educação da rede federal.",
+          "efeito": "Afeta recursos para alimentação de estudantes.",
+          "solidez": "Pesos, cobertura e uma alocação institucional constam do texto.",
+          "atualidade": "O fechamento do exercício permite comparar distribuição e execução.",
+          "clareza": "O exemplo do IFMG explica a diferença entre alocar e pagar."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-07/11999236.html"
+    },
+    {
+      "headline": "Municípios concentram os repasses para cantinhos de leitura no Rio de Janeiro",
+      "summary": "O MEC informa que R$ 13,51 milhões de um total de R$ 13,52 milhões em repasses para cantinhos de leitura no estado se destinaram a escolas municipais, nos ciclos de 2023/2024 e 2025/2026. A resposta lista 10.943 cantinhos na rede municipal e cinco na estadual. São números de repasse do programa, sem vistoria de instalação nem avaliação de outras iniciativas de leitura.",
+      "why_now": "O balanço de 19 de novembro permite verificar, no fim do ciclo de 2025/2026, quais escolas receberam recursos e se os espaços foram montados.",
+      "pitch": "Solicitar lista de escolas, valores e datas por unidade executora. Checar com a secretaria estadual o motivo do menor volume e confirmar a instalação em uma amostra de municípios.",
+      "evidence": "PDDE Cantinho da Leitura, total dos ciclos: rede municipal, 3.558 escolas, 10.943 cantinhos e R$ 13.514.605; rede estadual, uma escola, cinco cantinhos e R$ 6.175.",
+      "attachment_review": "Sem anexo público listado. Os valores usados são os do quadro de cantinhos de leitura. Outro quadro, sobre material de alfabetização, tem rótulos de pagamentos e pendências que exigem esclarecimento e não foi usado.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11948211",
+      "protocol": "23546.146588/2026-22",
+      "response_date": "2026-11-19",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 1,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "A resposta reúne escolas de todo o estado do Rio de Janeiro.",
+          "efeito": "Mostra a distribuição de um repasse federal de apoio à leitura.",
+          "solidez": "Valores e contagens por rede aparecem no texto oficial.",
+          "atualidade": "O ciclo informado termina em 2026 e pode ser checado por escola.",
+          "clareza": "O contraste entre redes cabe em uma frase."
+        },
+        "cobertura": "nao_coberto",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-07/11948211.html"
+    },
+    {
+      "headline": "Desapropriação da Fazenda Mutamba, em Marabá, chega a dezembro sem decreto",
+      "summary": "Em 1º de dezembro, o Incra informou que o decreto de desapropriação do Complexo Fazenda Mutamba, em Marabá (PA), ainda não havia sido assinado ou publicado. Também não havia indenização paga ou depositada, nem posse pelo Incra. A presidência do instituto havia elaborado ofício para o Ministério do Desenvolvimento Agrário com a minuta do decreto.",
+      "why_now": "O conselho diretor do Incra autorizou em agosto o encaminhamento da proposta. A resposta de dezembro mostra até onde o processo chegou desde aquela etapa, sem confundir a autorização com a desapropriação.",
+      "pitch": "Acompanhar o processo 54000.062562/2025-32 e perguntar ao Ministério do Desenvolvimento Agrário quando recebeu o ofício 30713454 e qual é a próxima etapa. Ouvir as famílias que aguardam a destinação da área.",
+      "evidence": "Na resposta de 01/12, o Incra informa que não houve assinatura ou publicação do decreto, pagamento ou depósito de indenização, emissão dos títulos da dívida agrária ou obtenção da posse. O instituto identifica o ofício 30713454 e a minuta 29978771.",
+      "attachment_review": "Não há anexo de resposta listado. O PDF anexado ao pedido retornou HTML nas duas tentativas. O Incra não entregou as minutas, classificadas como preparatórias; o estágio do processo foi confirmado no texto da resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11829564",
+      "protocol": "21210.011113/2026-82",
+      "response_date": "2026-12-01",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 3,
+          "solidez": 2,
+          "atualidade": 1,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Caso de reforma agrária em um município do Pará.",
+          "efeito": "A etapa do processo afeta a destinação de terra e a situação das famílias.",
+          "solidez": "O Incra confirma o estágio e identifica dois documentos do processo.",
+          "atualidade": "É uma atualização recente de um processo em curso desde a autorização de agosto.",
+          "clareza": "O leitor distingue minuta de decreto assinado."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-07/11829564.html"
+    }
+  ],
+  "precedents": [
+    {
+      "headline": "CGU manda Turismo entregar currículos mesmo fora da lista de publicação obrigatória",
+      "prior_denial": "O Ministério do Turismo disponibilizou 273 dos 667 currículos solicitados. Para outros servidores, invocou privacidade, ausência de obrigação de publicar e o trabalho de recuperar e tarjar documentos.",
+      "opened_information": "A decisão alcança 26 currículos de antigos ocupantes de cargos em comissão ou funções de confiança e os currículos de agentes ainda em atividade entre os 349 restantes. Não alcança 19 currículos que o órgão afirmou não possuir.",
+      "public_interest": "Formação e experiência ajudam a fiscalizar a qualificação de quem ocupa funções públicas.",
+      "access_status": "entrega determinada",
+      "decision": "Provimento parcial, assinado em 16/02/2023. Prazo de 60 dias a partir da publicação, no formato existente, com supressão de dados privados. O parecer não comprova o cumprimento, que não foi confirmado nesta apuração.",
+      "helps_with": "Citar o Parecer 78/2023 e pedir formação e experiência no formato existente, com tarja de contatos privados. A ausência de obrigação de publicar espontaneamente não basta para negar o acesso por pedido.",
+      "source_url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/02/cgu-conclui-analise-de-22-recursos-sobre-sigilos-impostos-a-informacoes-publicas/parecer-5",
+      "protocol": "72020.002810/2022-97",
+      "decision_date": "2023-02-16",
+      "evidence": "Decisão, pp. 5–6: “O MTur deverá fornecer ao requerente, no prazo de 60 (sessenta) dias” os currículos especificados, no formato existente e com ressalva de informações privadas."
+    }
+  ]
+}
