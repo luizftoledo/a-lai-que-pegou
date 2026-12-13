@@ -88,8 +88,8 @@ class Travas(unittest.TestCase):
         page, _ = publish.render(json.loads(path.read_text(encoding="utf-8")))
         self.assertIn('class="top-nav"', page)
         self.assertNotIn('class="topbar"', page)
-        self.assertIn("../assets/style.css?v=4", page)
-        self.assertIn("../assets/site.js?v=1", page)
+        self.assertIn("../assets/style.css?v=5", page)
+        self.assertIn("../assets/site.js?v=2", page)
         self.assertIn("resposta em 17/11/2026", page)
         self.assertIn("Decisão · 17/02/2023", page)
 

@@ -239,8 +239,8 @@ def render(issue):
 <meta name="description" content="{clean(issue['deck'])}"><link rel="canonical" href="{canonical}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Data Fixers"><meta property="og:title" content="{clean(issue['headline'])}"><meta property="og:description" content="{clean(issue['deck'])}"><meta property="og:image" content="https://luizftoledo.github.io/a-lai-que-pegou/assets/capa-lai.gif?v=4"><meta name="theme-color" content="#fbfbfa">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=4">
-<script src="../assets/site.js?v=1"></script></head><body>
+<link rel="stylesheet" href="../assets/style.css?v=5">
+<script src="../assets/site.js?v=2"></script></head><body>
 <nav class="top-nav"><div class="container nav-inner">
 <a class="brand" href="https://datafixers.org/index_pt.html" aria-label="Datafixers — página inicial"><img class="brand-logo" src="../assets/datafixers_logo.svg" alt="Data Fixers" width="183" height="40"></a>
 <a class="project-name" href="../index.html">A <span class="hl">LAI</span> que pegou</a>

@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A LAI que pegou · Datafixers</title>
+<title>A LAI que pegou · Data Fixers</title>
+<link rel="canonical" href="https://luizftoledo.github.io/a-lai-que-pegou/">
 <meta name="description" content="Newsletter semanal sobre o que as respostas à Lei de Acesso à Informação revelam. Um projeto Datafixers.">
 <meta property="og:title" content="A LAI que pegou · Datafixers"><meta property="og:description" content="O que as respostas à LAI revelam, toda semana."><meta property="og:image" content="https://luizftoledo.github.io/a-lai-que-pegou/assets/capa-lai.gif?v=4"><meta property="og:site_name" content="Data Fixers">
 <meta name="theme-color" content="#fbfbfa">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=4">
-<script src="assets/site.js?v=1"></script>
+<link rel="stylesheet" href="assets/style.css?v=5">
+<script src="assets/site.js?v=2"></script>
 </head><body>
 <nav class="top-nav"><div class="container nav-inner">
 <a class="brand" href="https://datafixers.org/index_pt.html" aria-label="Datafixers — página inicial"><img class="brand-logo" src="assets/datafixers_logo.svg" alt="Data Fixers" width="183" height="40"></a>
@@ -17,10 +18,10 @@
 
 <header class="hero"><div class="container"><div class="hero-grid">
 <div>
-<div class="kicker">Um projeto Datafixers · Newsletter semanal</div>
+<div class="kicker">Data Fixers · Newsletter semanal</div>
 <h1>A <span class="hl">LAI</span> que pegou</h1>
-<p class="subtitle">O que as respostas à Lei de Acesso revelam</p>
-<p class="lede">Desde 2012, a <a class="term" href="#lai">Lei de Acesso à Informação</a> já recebeu mais de 1 milhão de pedidos só no governo federal. Para todos os efeitos, é uma lei que pegou. Cada resposta pode guardar dados, documentos e decisões que pouca gente conhece, mas quase ninguém tem tempo de ler tudo. Toda semana, a gente garimpa os pedidos respondidos e os <a class="term" href="#precedente">precedentes</a> que merecem atenção e entrega o que importa.</p>
+<p class="subtitle">O que o governo respondeu nesta semana?</p>
+<p class="lede">Toda semana, lemos respostas a pedidos feitos pela <a class="term" href="#lai">Lei de Acesso à Informação</a>. Selecionamos documentos, números e <a class="term" href="#precedente">decisões em recurso</a> que podem render reportagens. Você pode conferir as fontes e descobrir o que perguntar em seguida.</p>
 <div class="hero-actions"><a class="btn-primary" id="cta-latest" href="#arquivo">Ler a edição mais recente</a><a class="btn-secondary" href="#arquivo">Ver todas as edições</a></div>
 </div>
 <figure class="hero-mark"><img src="assets/robo-lai.svg" width="360" height="220" alt="Robô do Datafixers examinando documentos públicos com uma lupa"><figcaption class="kicker">Uma edição nova toda segunda-feira</figcaption></figure>
@@ -31,6 +32,11 @@
 
 <section class="section" id="arquivo">
 <div class="section-head"><div><div class="kicker">Arquivo</div><h2>Edições</h2></div><span class="kicker" id="count"></span></div>
+<div class="archive-tools" hidden>
+<label for="archive-query">Pesquisar títulos, destaques ou datas</label>
+<div class="archive-search"><input id="archive-query" type="search" placeholder="Ex.: educação ou 07/12/2026" autocomplete="off"><button id="archive-clear" type="button" hidden>Limpar</button></div>
+<p class="archive-feedback" id="archive-feedback" role="status"></p>
+</div>
 <div id="latest" aria-live="polite"><p class="loading">Carregando edições…</p></div>
 <ol id="edicoes" class="archive"></ol>
 </section>
@@ -60,11 +66,18 @@
 <script>
 function fmt(d){const [y,m,dd]=d.split('-');return `${dd}/${m}/${y}`}
 function el(t,c,txt){const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
-fetch('status.json?'+Date.now()).then(r=>{if(!r.ok)throw Error('status indisponível');return r.json()}).then(s=>{
+async function loadArchive(){
+ const top=document.getElementById('latest'),list=document.getElementById('edicoes');
+ top.textContent='Carregando edições…';
+ try{
+ const response=await fetch('status.json',{cache:'no-cache'});
+ if(!response.ok) throw Error('status indisponível');
+ const s=await response.json();
+ if(!Array.isArray(s.edicoes)) throw Error('arquivo inválido');
  const entries=[...(s.edicoes||[])].sort((a,b)=>b.data.localeCompare(a.data));
- const top=document.getElementById('latest'),list=document.getElementById('edicoes');top.textContent='';
+ top.replaceChildren();list.replaceChildren();
  if(!entries.length){top.textContent='Nenhuma edição publicada.';return}
- document.getElementById('count').textContent=entries.length+' edições';
+ document.getElementById('count').textContent=entries.length+(entries.length===1?' edição':' edições');
  const [first,...rest]=entries;
  document.getElementById('cta-latest').href=first.file;
  const f=el('article','latest'),meta=el('div','meta');
@@ -78,7 +91,26 @@ fetch('status.json?'+Date.now()).then(r=>{if(!r.ok)throw Error('status indispon�
   const b=el('div'),h3=el('h3'),l=el('a',null,e.titulo);l.href=e.file;h3.append(l);b.append(h3);
   if(e.em_destaque)b.append(el('p',null,e.em_destaque));
   li.append(m,b,el('span','go','Ler →'));list.append(li)});
+ const input=document.getElementById('archive-query'),clear=document.getElementById('archive-clear');
+ const fold=text=>text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ const rows=[f,...list.children].map((node,i)=>({node,text:fold([entries[i].titulo,entries[i].em_destaque,entries[i].data,fmt(entries[i].data)].join(' '))}));
+ function filter(){
+  const term=fold(input.value); let hits=0;
+  rows.forEach(({node,text})=>{node.hidden=!text.includes(term);if(!node.hidden)hits++});
+  clear.hidden=!input.value;
+  document.getElementById('archive-feedback').textContent=!term?'':hits===0?'Nenhuma edição encontrada. Tente outro termo.':hits===1?'1 edição encontrada.':hits+' edições encontradas.';
+ }
+ input.oninput=filter;clear.onclick=()=>{input.value='';filter();input.focus()};
+ document.querySelector('.archive-tools').hidden=false;
+ filter();
  const age=(Date.now()-new Date(first.data+'T12:00:00Z'))/86400000;
  if(age>8){const n=document.getElementById('notice');n.hidden=false;const why=(s.last_run_status&&s.last_run_status!=='success'&&s.last_run_date)?` Rodada de ${fmt(s.last_run_date)}: ${s.last_run_public_note||'sem edição'}`:'';n.textContent=`Última edição publicada em ${fmt(first.data)}.${why} As edições anteriores permanecem no arquivo.`}
-}).catch(()=>{document.getElementById('latest').textContent='Não foi possível carregar o arquivo agora.'});
+ }catch{
+  const retry=el('button','btn-secondary','Tentar novamente');
+  retry.type='button';retry.onclick=loadArchive;
+  list.replaceChildren();
+  top.replaceChildren(el('p','loading','Não foi possível carregar as edições.'),retry);
+ }
+}
+loadArchive();
 </script></body></html>

@@ -1,59 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 240" role="img" aria-label="Data Fixers">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" role="img" aria-label="Data Fixers">
   <title>Data Fixers</title>
-
-  <!-- Pale mint highlight bar behind DATA only -->
-  <rect x="288" y="118" width="250" height="60" fill="#b4d7d1"/>
-
-  <!-- DATA wordmark (weight 500) -->
-  <text x="413" y="162"
-        font-family="Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
-        font-size="88" font-weight="500" fill="#1a1f1f"
-        text-anchor="middle" letter-spacing="6">DATA</text>
-
-  <!-- FIXERS wordmark (weight 850) -->
-  <text x="725" y="162"
-        font-family="Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
-        font-size="88" font-weight="850" fill="#1a1f1f"
-        text-anchor="middle" letter-spacing="6">FIXERS</text>
-
-  <!-- ============================================================ -->
-  <!-- Robot: "head peeking over the laptop" — option 03            -->
-  <!-- Placed on the LEFT side of the frame                          -->
-  <!-- ============================================================ -->
-  <g id="robot" transform="translate(40 43)">
-    <!-- Big open laptop centered -->
-    <!-- screen / lid from front -->
-    <rect x="30" y="68" width="120" height="60" rx="3" fill="#dbe2e0" stroke="#1a1f1f" stroke-width="2.5"/>
-    <rect x="34" y="72" width="112" height="52" rx="2" fill="#1a1f1f"/>
-    <rect x="38" y="76" width="104" height="44" fill="#0e1414"/>
-    <!-- chart bars -->
-    <rect x="44"  y="110" width="7" height="8"  fill="#b4d7d1"/>
-    <rect x="57"  y="102" width="7" height="16" fill="#b4d7d1"/>
-    <rect x="70"  y="94"  width="7" height="24" fill="#9fc9c2"/>
-    <rect x="83"  y="100" width="7" height="18" fill="#b4d7d1"/>
-    <rect x="96"  y="88"  width="7" height="30" fill="#9fc9c2"/>
-    <rect x="109" y="96"  width="7" height="22" fill="#b4d7d1"/>
-    <rect x="122" y="104" width="7" height="14" fill="#b4d7d1"/>
-    <!-- hinge + base -->
-    <line x1="26" y1="128" x2="154" y2="128" stroke="#1a1f1f" stroke-width="2"/>
-    <path d="M 22 128 L 158 128 L 164 144 L 16 144 Z"
-          fill="#dbe2e0" stroke="#1a1f1f" stroke-width="2.5" stroke-linejoin="round"/>
-    <line x1="72" y1="135" x2="108" y2="135" stroke="#9fc9c2" stroke-width="2" stroke-linecap="round"/>
-
-    <!-- Robot head peeking over the screen -->
-    <line x1="90" y1="14" x2="90" y2="26" stroke="#1a1f1f" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="90" cy="10" r="4" fill="#b4d7d1" stroke="#1a1f1f" stroke-width="2"/>
-    <rect x="62" y="26" width="56" height="42" rx="9" fill="#b4d7d1" stroke="#1a1f1f" stroke-width="2.5"/>
-    <!-- ears -->
-    <rect x="58"  y="38" width="4" height="16" rx="1" fill="#1a1f1f"/>
-    <rect x="118" y="38" width="4" height="16" rx="1" fill="#1a1f1f"/>
-    <!-- visor -->
-    <rect x="68" y="34" width="44" height="20" rx="3" fill="#1a1f1f"/>
-    <circle cx="80"  cy="44" r="2.4" fill="#b4d7d1"/>
-    <circle cx="100" cy="44" r="2.4" fill="#b4d7d1"/>
-
-    <!-- tiny hands on top of the lid -->
-    <circle cx="46"  cy="68" r="4" fill="#b4d7d1" stroke="#1a1f1f" stroke-width="2"/>
-    <circle cx="134" cy="68" r="4" fill="#b4d7d1" stroke="#1a1f1f" stroke-width="2"/>
+  <g fill="#102b28" stroke="#102b28" stroke-width="7" stroke-linejoin="round">
+    <path d="M76 12V31M30 51V65M122 51V65" stroke-linecap="round"/>
+    <circle cx="76" cy="10" r="6" fill="#a6e3d3"/>
+    <rect x="37" y="27" width="78" height="60" rx="17" fill="#a6e3d3"/>
+    <rect x="46" y="38" width="60" height="30" rx="11" stroke="none"/>
+    <path d="M63 51V56M89 51V56" stroke="#a6e3d3" stroke-width="8" stroke-linecap="round"/>
+    <rect x="17" y="78" width="118" height="58" rx="7"/>
+    <path d="M44 122V108H55V122ZM62 122V96H73V122ZM80 122V103H91V122ZM98 122V90H109V122Z" fill="#a6e3d3" stroke="none"/>
+    <path d="M6 136H146L139 144H13Z" fill="#102b28"/>
+  </g>
+  <g fill="#207364" fill-rule="evenodd">
+    <path transform="translate(176 48)" d="M0 0H23C65 0 65 60 23 60H0ZM13 12V48H23C47 48 47 12 23 12Z"/>
+    <path transform="translate(228 48)" d="M0 60L22 0H38L60 60H46L42 48H18L14 60ZM22 37H38L30 13Z"/>
+    <path transform="translate(274 48)" d="M0 0H50V12H32V60H18V12H0Z"/>
+    <path transform="translate(318 48)" d="M0 60L22 0H38L60 60H46L42 48H18L14 60ZM22 37H38L30 13Z"/>
+  </g>
+  <g fill="#102b28" fill-rule="evenodd">
+    <path transform="translate(404 48)" d="M0 0H44V12H13V25H40V37H13V60H0Z"/>
+    <path transform="translate(457 48)" d="M0 0H13V60H0Z"/>
+    <path transform="translate(478 48)" d="M0 0H16L28 20L40 0H56L36 30L56 60H40L28 40L16 60H0L20 30Z"/>
+    <path transform="translate(542 48)" d="M0 0H44V12H13V24H41V35H13V48H45V60H0Z"/>
+    <path transform="translate(597 48)" d="M0 0H26C52 0 56 29 38 38L52 60H36L24 41H13V60H0ZM13 12V29H25C39 29 39 12 25 12Z"/>
+    <path transform="translate(651 48)" d="M48 17L35 19C33 8 15 9 15 17C15 26 49 20 49 42C49 67 2 68 0 43L13 41C15 53 36 52 36 43C36 33 2 39 2 17C2 -6 45 -7 48 17Z"/>
   </g>
 </svg>

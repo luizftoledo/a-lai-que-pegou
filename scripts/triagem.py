@@ -19,6 +19,8 @@ import csv
 import io
 import json
 import re
+import shutil
+import tempfile
 import sys
 import urllib.error
 import urllib.request
@@ -50,22 +52,53 @@ PESSOAL = re.compile(
 NUMERO = re.compile(r"R\$\s?[\d.]+(?:,\d+)?|\b\d{1,3}(?:\.\d{3})+(?:,\d+)?\b|\b\d+(?:,\d+)?\s?%")
 
 
+def validar_zip(caminho):
+    """Recusa HTML, ZIP truncado, tabelas ausentes e arquivos com falha de CRC."""
+    with zipfile.ZipFile(caminho) as z:
+        for trecho in ("_Pedidos_csv", "PedidosLinkArquivo", "_Recursos_csv"):
+            if not any(trecho in f.filename and f.file_size for f in z.infolist()):
+                raise ValueError(f"Tabela ausente ou vazia no ZIP da CGU: {trecho}")
+        invalido = z.testzip()
+        if invalido:
+            raise ValueError(f"Arquivo corrompido no ZIP da CGU: {invalido}")
+
+
 def baixar(ano):
-    """Baixa o ZIP do ano se o servidor tiver versão mais nova que a do cache."""
+    """Valida o arquivo antes de substituir a última cópia íntegra em disco."""
     CACHE.mkdir(exist_ok=True)
     destino = CACHE / f"Arquivos_csv_{ano}.zip"
     meta = CACHE / f"Arquivos_csv_{ano}.json"
     headers = dict(UA)
     if destino.exists() and meta.exists():
-        headers["If-Modified-Since"] = json.loads(meta.read_text())["last_modified"]
+        try:
+            modificado = json.loads(meta.read_text()).get("last_modified")
+            if modificado:
+                validar_zip(destino)
+                headers["If-Modified-Since"] = modificado
+        except (ValueError, OSError, zipfile.BadZipFile, AttributeError):
+            pass  # Repetir a coleta sem o cache inválido.
     try:
         with urllib.request.urlopen(urllib.request.Request(BASE.format(ano=ano), headers=headers), timeout=300) as r:
-            destino.write_bytes(r.read())
-            meta.write_text(json.dumps({"last_modified": r.headers.get("Last-Modified", "")}))
+            modificado = r.headers.get("Last-Modified", "")
+            with tempfile.TemporaryDirectory(dir=CACHE) as tmp:
+                novo = Path(tmp) / destino.name
+                with novo.open("wb") as f:
+                    shutil.copyfileobj(r, f)
+                validar_zip(novo)
+                nova_meta = Path(tmp) / meta.name
+                nova_meta.write_text(json.dumps({"last_modified": modificado}))
+                novo.replace(destino)
+                nova_meta.replace(meta)
     except urllib.error.HTTPError as e:
-        if e.code != 304:
+        if e.code != 304 or "If-Modified-Since" not in headers:
             raise
-    return destino, json.loads(meta.read_text())["last_modified"]
+        modificado = headers["If-Modified-Since"]
+    return destino, modificado
+
+
+def anos_da_janela(hoje, dias, dias_recursos):
+    primeiro = (hoje - timedelta(days=max(dias, dias_recursos))).year
+    return list(range(primeiro, hoje.year + 1))
 
 
 def linhas(zip_path, trecho):
@@ -107,7 +140,7 @@ def main():
     hoje = date.fromisoformat(a.hoje)
     inicio = (hoje - timedelta(days=a.dias)).isoformat()
     inicio_rec = (hoje - timedelta(days=a.dias_recursos)).isoformat()
-    anos = sorted({hoje.year, (hoje - timedelta(days=a.dias_recursos)).year})
+    anos = anos_da_janela(hoje, a.dias, a.dias_recursos)
 
     try:
         fontes = [baixar(ano) for ano in anos]
@@ -122,7 +155,8 @@ def main():
         for d in linhas(zip_path, "_Pedidos_csv"):
             total_pedidos += 1
             resp_em = iso(d["DataResposta"])
-            mais_recente = max(mais_recente, resp_em)
+            if resp_em <= hoje.isoformat():
+                mais_recente = max(mais_recente, resp_em)
             if not (inicio <= resp_em <= hoje.isoformat()):
                 continue
             total_janela += 1
@@ -187,14 +221,18 @@ def main():
     atraso = (hoje - date.fromisoformat(mais_recente)).days if mais_recente else 999
     velha = atraso > FONTE_VELHA_DIAS
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps({
+    conteudo = json.dumps({
         "gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "fonte": {"urls": [BASE.format(ano=x) for x in anos], "last_modified": [lm for _, lm in fontes],
                   "resposta_mais_recente": mais_recente, "dias_de_atraso": atraso, "desatualizada": velha},
         "janela": {"de": inicio, "ate": hoje.isoformat(), "recursos_de": inicio_rec},
         "respondidos_na_janela": total_janela, "apos_filtros": len(candidatos),
         "candidatos": candidatos[:a.max], "recursos": recursos,
-    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    }, ensure_ascii=False, indent=1) + "\n"
+    with tempfile.TemporaryDirectory(dir=OUT.parent) as tmp:
+        novo = Path(tmp) / OUT.name
+        novo.write_text(conteudo, encoding="utf-8")
+        novo.replace(OUT)
     print(f"{total_janela} respondidos de {inicio} a {hoje}; {len(candidatos)} após filtros; "
           f"{min(len(candidatos), a.max)} gravados; {len(recursos)} recursos deferidos ou com perda de objeto (CGU/CMRI). "
           f"Resposta mais recente na base: {mais_recente}.")
