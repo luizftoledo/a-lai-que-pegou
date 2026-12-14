@@ -1,0 +1,34 @@
+{
+  "id_pedido": "11883709",
+  "protocolo": "71003.075465/2026-80",
+  "orgao": "MD – Ministério da Defesa",
+  "data_registro": "2026-10-23",
+  "data_resposta": "2026-12-07",
+  "decisao": "Acesso Concedido",
+  "resumo_solicitacao": "-",
+  "pedido": "Quero lista das empresas comerciais em que a Operação Acolhida compra de passagem de voos comerciais para interiorização Com o período de prestação de serviços para a Força Tarefa,  Quero quantidade de voos por ano (série histórica), com especificação de quantidades de pessoa por trecho (de onde para onde).  E quero o montante de gasto ANUAL com cada uma das empresas aereas.",
+  "resposta": "Prezado(a) Cidadão(ã),  Ao cumprimentá-lo(a) cordialmente, reporto-me ao pedido formulado por Vossa Senhoria de NUP 71003.075465/2026-80, de 23 de outubro de 2026.  Observação: As tabelas mencionadas seguem em anexo, tendo em vista que a plataforma Fala.BR descaracteriza a formatação tabular quando as informações são inseridas diretamente no campo de resposta, o que pode comprometer a adequada visualização e interpretação dos dados.  Após consulta ao órgão competente do Ministério da Defesa, o Serviço de Informações ao Cidadão (SIC-MD) informa que as passagens aéreas utilizadas na interiorização foram emitidas nas companhias GOL, LATAM e AZUL, no período de outubro de 2023 a 15 de novembro de 2026 (data de corte dos registros). A aquisição das passagens é intermediada pela empresa contratada AIRES, por meio dos Contratos nº 20/2023, 52/2023 (e 52/2023-2), 57/2023, 13/2024 e 20/2024.  Os registros da Força-Tarefa são controlados por passagens emitidas (passageiros por itinerário), e não por voos operados. Assim, a série histórica é apresentada em quantidade de passagens, por ano e por companhia aérea:  Ano  GOL  LATAM  AZUL  Total de Passagens  2023 (out a dez)  530  998  1.582  3.110  2024  2.922  1.562  5.952  10.436  2025  2.199  1.076  1.891  5.166  2026 (até 15/11)  1.097  1.079  625  2.801  Total  6.748  4.715  10.050  21.513  Os itinerários partem, em sua quase totalidade, de Manaus (AM) e Boa Vista (RR) (16.222 e 5.239 passagens no período, respectivamente), com ou sem conexões, para 69 destinos finais distintos. Os principais destinos finais, no período, foram Chapecó (SC) \u0013 3.162, Cascavel (PR) e Curitiba (PR) \u0013 1.770 cada, Campo Grande (MS) \u0013 1.137, Porto Alegre (RS) \u0013 1.124, Navegantes (SC) \u0013 1.019, Cuiabá (MT) \u0013 824, e Caxias do Sul (RS) \u0013 797.  A quantidade de pessoas por trecho (origem, conexões e destino final), discriminada ano a ano, consta na planilha anexa (9412014), abas 3 (itinerário completo) e 4 (consolidado origem e destino final).  Os valores pagos à empresa contratada AIRES, por ano e por contrato, são os seguintes:    Ano Contrato  Valor (R$)  2024 57/2023  8.739.311,44  2024 13/2024  7.793.009,73  2024 20/2024  10.664.357,39  2024 20/2023  5.599.193,58  2024 Subtotal  32.795.872,14  2025 13/2024  6.840.979,05  2025 52/2023  3.654.483,60  2025 57/2023  8.869.060,28  2025 52/2023-2  1.990.784,15  2025 Subtotal  21.355.307,08  2026 52/2023-2  7.260.662,90  2026 57/2023  4.693.739,31  2026 Subtotal  11.954.402,21  Total    66.105.581,43  Esclarece-se que os dispêndios foram consolidados por contrato com a empresa AIRES, responsável pela emissão das passagens, e não por companhia aérea (GOL, LATAM e AZUL), não havendo, nos registros da Unidade Gestora Executora, a discriminação do valor anual por companhia.   Caso haja alguma dúvida remanescente, este SIC-MD coloca-se à disposição para esclarecimento por meio do telefone (61) 3312-8528 e pelo endereço eletrônico sic@defesa.gov.br.     Atenciosamente,  Serviço de Informações ao Cidadão do Ministério da Defesa \u0013 SIC-MD.",
+  "resposta_cortada": false,
+  "anexos_informados_pela_cgu": [
+    {
+      "NomeArquivo": "PSG_VS_TRECHO_OUT_23_A_NOV_25.pdf",
+      "TipoAnexo": "Anexo Resposta",
+      "UrlArquivo": "https://buscalai.cgu.gov.br/PedidosLai/DetalhePedido?idAnexo=11302891&idAws=AnexosManifestacao/11883709/8ef0053c-bc67-4e86-aff6-3f61468ff033&fileName=PSG_VS_TRECHO_OUT_23_A_NOV_25.pdf&idTipoAnexo=2&handler=DownloadFile"
+    },
+    {
+      "NomeArquivo": "tabelas 5465.docx",
+      "TipoAnexo": "Anexo Resposta",
+      "UrlArquivo": "https://buscalai.cgu.gov.br/PedidosLai/DetalhePedido?idAnexo=11302892&idAws=AnexosManifestacao/11883709/da45e58c-7a98-4f17-9cd2-2ac7faaf3107&fileName=tabelas 5465.docx&idTipoAnexo=2&handler=DownloadFile"
+    }
+  ],
+  "proveniencia": {
+    "editor": "A LAI que pegou",
+    "tipo": "Cópia de textos da base pública da CGU; não é uma página da CGU.",
+    "registro_oficial": "https://informabr.cgu.gov.br/busca/11883709",
+    "zip_oficial": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+    "arquivo_csv": "20261213_Pedidos_csv_2026.csv",
+    "zip_sha256": "41c7498e48708ec2a03387533d8948928e9848918234fd04cccfeb0c9e72b43c",
+    "edicao": "2026-12-14",
+    "anexos": "A lista abaixo não significa que os arquivos foram abertos ou arquivados."
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "headline": "Passagens comerciais da Operação Acolhida caem pela metade em um ano",
+  "deck": "As passagens comerciais da Operação Acolhida, os gastos de hospedagem na COP31, a execução de obras da transposição, os pagamentos por conservação na Amazônia e a educação escolar indígena no Espírito Santo.",
+  "items": [
+    {
+      "topic": "Migração",
+      "headline": "Passagens comerciais da Operação Acolhida caem pela metade em um ano",
+      "summary": "A Defesa registrou 10.436 passagens comerciais emitidas para a interiorização de migrantes em 2024 e 5.166 em 2025, queda de 50,5%. Em 2026, foram 2.801 até 15 de novembro. Chapecó foi o principal destino final da série iniciada em outubro de 2023, com 3.162 das 21.513 passagens. O balanço não conta voos, pessoas únicas ou todos os deslocamentos da operação.",
+      "why_now": "Em 9 de dezembro, uma comissão da Câmara aprovou um requerimento que questiona a continuidade da operação. A série permite testar o que já mudou nas compras de passagens comerciais.",
+      "pitch": "Pedir a série mensal de pessoas interiorizadas por modal, incluindo voos militares, e cruzar com as passagens comerciais. Conferir se a queda reflete demanda, mudança de itinerários ou substituição do tipo de transporte.",
+      "evidence": "Ministério da Defesa: 10.436 passagens em 2024; 5.166 em 2025; 2.801 até 15/11/2026. De outubro de 2023 a novembro de 2026, 21.513 no total; 3.162 com destino final a Chapecó.",
+      "attachment_review": "Os dois anexos listados retornaram o HTML do portal em duas tentativas. A série anual e o total de Chapecó estão no corpo da resposta. Não foram utilizados os itinerários detalhados dos anexos.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11883709",
+      "protocol": "71003.075465/2026-80",
+      "response_date": "2026-12-07",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Política federal de acolhimento com destinos em dezenas de cidades.",
+          "efeito": "O transporte gratuito influencia onde migrantes podem morar e trabalhar.",
+          "solidez": "Série oficial com números exatos, data de corte e unidade definida.",
+          "atualidade": "Requerimento sobre a continuidade foi aprovado pela Câmara em 9 de dezembro.",
+          "clareza": "A comparação usa dois anos completos e distingue o dado parcial de 2026."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-14/11883709.html",
+      "coverage_urls": [
+        "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/credn/noticias/comissao-questiona-a-continuidade-da-operacao-acolhida-junto-ao-ministerio-da-defesa"
+      ]
+    },
+    {
+      "topic": "Meio ambiente",
+      "headline": "Floresta+ aprova 278 na segunda parcela para assentados, ante 649 na primeira",
+      "summary": "No edital de 2024 do Floresta+ Amazônia para assentamentos da reforma agrária, o Ministério do Meio Ambiente informou 649 beneficiários aprovados para a primeira parcela e 278 para a segunda, depois de monitorar os dados de desmatamento. Os pagamentos somaram R$ 1,89 milhão nos dois ciclos. A resposta descreve as regras, mas não discrimina por que cada beneficiário deixou de avançar.",
+      "why_now": "O balanço do edital anterior ajuda a examinar o desenho das novas chamadas para territórios coletivos e reservas extrativistas, que o ministério descrevia como ainda em inscrição em 10 de dezembro.",
+      "pitch": "Pedir os números de não aprovação por assentamento e motivo. Comparar as decisões com os dados do Prodes e perguntar se redução de desmatamento coletivo e outras exigências tiveram efeitos distintos na segunda parcela.",
+      "evidence": "Chamada 01/2024: 741 inscrições; 649 aprovados para a primeira parcela; 278 para a segunda; R$ 1.392.600 e R$ 500.400 pagos nos respectivos ciclos.",
+      "attachment_review": "A planilha e o PDF via BuscaLAI retornaram HTML em duas tentativas. O edital disponível diretamente no Ministério foi lido para conferir as regras; as contagens e os valores vêm da resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12074357",
+      "protocol": "02303.032362/2026-28",
+      "response_date": "2026-12-10",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Edital para assentamentos elegíveis em municípios prioritários da Amazônia.",
+          "efeito": "A aprovação define pagamento direto a famílias por conservação.",
+          "solidez": "A resposta dá as contagens e os desembolsos de cada ciclo.",
+          "atualidade": "A resposta permite comparar as etapas com as novas chamadas abertas.",
+          "clareza": "A queda fica clara ao comparar a primeira e a segunda parcela."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/mma/pt-br/composicao/secd/edital-para-assentamentos/Edital_assentamentos_22_05_20242.pdf",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-14/12074357.html"
+    },
+    {
+      "topic": "Clima",
+      "headline": "Itamaraty informa gasto de US$ 440 mil com hospedagem na COP31",
+      "summary": "A Secretaria de Gestão Administrativa do Itamaraty informou US$ 440.415 em hospedagem na viagem da delegação brasileira à conferência do clima em Antália, com gastos apurados até 8 de dezembro. A resposta encaminha a consulta de diárias e passagens a outros registros. O valor não é o custo total da viagem nem uma conta individual da comitiva presidencial.",
+      "why_now": "Um mês depois da conferência, o recorte oficial de hospedagem ajuda a separar gastos registrados de estimativas sobre a viagem.",
+      "pitch": "Pedir à embaixada em Ancara as faturas por hotel, período, número de quartos e eventuais cancelamentos. Conciliar os pagamentos com o SCDP e separar os gastos de cada órgão.",
+      "evidence": "A Secretaria de Gestão Administrativa registra US$ 440.415,00 em hospedagem até 08/12/2026. Diárias e passagens de servidores do MRE são remetidas aos painéis próprios.",
+      "attachment_review": "Os três links de anexos retornaram HTML em duas tentativas. O valor de hospedagem e seu corte constam no texto. Não foram somadas despesas dos anexos.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11994122",
+      "protocol": "09002.003672/2026-79",
+      "response_date": "2026-12-11",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Despesa da delegação federal em evento internacional específico.",
+          "efeito": "Permite fiscalizar gastos públicos de uma missão oficial.",
+          "solidez": "Valor em dólares e data de corte constam do texto oficial.",
+          "atualidade": "Resposta de dezembro permite atualizar a discussão no primeiro mês após o evento.",
+          "clareza": "Hospedagem é uma categoria fácil de distinguir do custo total da viagem."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-14/11994122.html"
+    },
+    {
+      "topic": "Obras públicas",
+      "headline": "Recorte de obras da transposição do São Francisco tem R$ 442 milhões pagos",
+      "summary": "Em resposta sobre obras de 2026 sem pagamento integral, o Ministério da Integração e do Desenvolvimento Regional informou R$ 530,8 milhões empenhados e R$ 442,3 milhões pagos em 14 registros de obras e instalações do departamento de projetos estratégicos. No recorte, o saldo entre o empenhado e o pago é de R$ 88,5 milhões. A pasta afirma que as obras da transposição ali listadas foram bancadas por programação própria, sem emendas parlamentares em 2026.",
+      "why_now": "O balanço chega no fechamento do orçamento de 2026, após o Fiscobras apontar a diferença entre empenhar e pagar obras.",
+      "pitch": "Pedir a planilha SEI 7169802 atualizada e separar o saldo de cada contrato por etapa da obra. Verificar se os valores em aberto correspondem a medições futuras ou a pagamentos vencidos.",
+      "evidence": "O Departamento de Projetos Estratégicos listou 14 registros: R$ 530.811.822,49 empenhados, R$ 446.143.694,92 liquidados e R$ 442.273.065,21 pagos. O saldo de R$ 88.538.757,28 é cálculo sobre esses números.",
+      "attachment_review": "O ZIP indicado pelo órgão retornou HTML em duas tentativas. Os valores desse recorte constam do texto. Não se presume atraso, nem se extrapola para o orçamento de toda a transposição.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11955286",
+      "protocol": "59009.000947/2026-21",
+      "response_date": "2026-12-07",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "Recorte de infraestrutura hídrica com interesse regional no Nordeste.",
+          "efeito": "Quantifica execução de obras de grande porte com verba federal.",
+          "solidez": "Três estágios da despesa são informados em valores exatos.",
+          "atualidade": "Fechamento do orçamento de 2026 permite acompanhamento dos saldos.",
+          "clareza": "A diferença se explica pela comparação de empenhos e pagamentos."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://portal.tcu.gov.br/publicacoes-institucionais/relatorio-de-fiscalizacao/fiscobras",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-14/11955286.html"
+    },
+    {
+      "topic": "Educação indígena",
+      "headline": "Censo concentra todas as escolas indígenas do Espírito Santo em Aracruz",
+      "summary": "O MEC informou que o Censo Escolar de 2025 registrou sete escolas indígenas e 1.130 matrículas no Espírito Santo, todas em Aracruz. A pasta também disse não ter localizado documentos administrativos específicos sobre as demandas de comunidades citadas em Linhares, Conceição da Barra e Guarapari. O recorte censitário não demonstra que nessas comunidades não haja alunos indígenas em outras escolas.",
+      "why_now": "A resposta de 11 de dezembro saiu enquanto a comissão gestora do território educacional de Minas Gerais e Espírito Santo ainda estava em formação. Esse grupo deve organizar o diagnóstico e o plano de ação.",
+      "pitch": "Pedir às redes locais matrículas, transporte escolar, materiais e registros de consulta às comunidades. Perguntar à comissão como vai ouvir os grupos que não aparecem individualizados nos registros disponíveis.",
+      "evidence": "Item 4: Censo Escolar 2025, sete escolas indígenas e 1.130 matrículas, todas em Aracruz. Item 8: a unidade consultada não identificou pareceres, relatórios ou ofícios específicos sobre as demandas das comunidades citadas.",
+      "attachment_review": "Os links da portaria e da planilha no BuscaLAI retornaram HTML em duas tentativas. As contagens de 2025 e os limites do levantamento constam no texto; não foram usados dados de 2026 da planilha.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12056647",
+      "protocol": "23546.158037/2026-10",
+      "response_date": "2026-12-11",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 1,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Recorte estadual sobre a modalidade em comunidades indígenas.",
+          "efeito": "Visibilidade da demanda influencia a garantia de atendimento escolar diferenciado.",
+          "solidez": "A resposta informa a concentração das escolas e o escopo da busca documental.",
+          "atualidade": "Há um diagnóstico territorial em preparação, sem data de conclusão informada.",
+          "clareza": "Uma frase identifica município, escolas e o recorte do Censo Escolar."
+        },
+        "cobertura": "nao_coberto",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-14/12056647.html"
+    }
+  ],
+  "precedents": [
+    {
+      "headline": "Caixa libera dados do consignado do Auxílio Brasil durante recurso à CGU",
+      "prior_denial": "A Caixa havia negado as estatísticas de empréstimos, alegando sigilo bancário, empresarial e risco concorrencial. Manteve os argumentos nas instâncias internas.",
+      "opened_information": "A Caixa enviou as estatísticas solicitadas sobre o crédito consignado. O parecer registra 2.968.458 clientes e R$ 7.662.867.142,53 contratados.",
+      "public_interest": "Permite fiscalizar a escala de uma modalidade de crédito ligada a um programa social sem expor contratos individuais.",
+      "access_status": "entrega confirmada",
+      "decision": "Em 14/02/2023, a CGU declarou a perda de objeto porque a Caixa forneceu os dados durante a instrução. O parecer registra o envio por e-mail em 10/02/2023. A Caixa reconsiderou a recusa após nova interlocução da CGU e citou a suspensão do produto. Não houve uma ordem geral de divulgação de operações bancárias.",
+      "helps_with": "Pedir estatísticas agregadas e questionar qual risco concreto subsiste. Se a mesma informação já foi entregue por outro órgão ou se o produto foi suspenso, indicar esses fatos no recurso.",
+      "source_url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/02/cgu-conclui-analise-de-22-recursos-sobre-sigilos-impostos-a-informacoes-publicas/parecer-4",
+      "protocol": "18840.002678/2022-14",
+      "decision_date": "2023-02-14",
+      "evidence": "Parecer 55/2023, § 23: “As informações foram enviadas ao endereço de e-mail do recorrente conforme o cadastro registrado na Plataforma Fala.BR em 10/02/2023.”"
+    }
+  ]
+}

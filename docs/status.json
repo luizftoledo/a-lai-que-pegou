@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T08:07:15.101587+00:00",
+  "last_run": "2026-12-14T08:04:52.756372+00:00",
   "last_run_status": "success",
   "last_run_note": "5 pedidos e 1 precedentes verificados",
   "schedule": "semanal, às segundas 08:00 Europe/London, desde 05/10/2026",
@@ -138,7 +138,16 @@
       "em_destaque": "O saldo do Auxílio Reconstrução no Rio Grande do Sul, a comprovação nos leilões do Eco Invest, dois recortes de verbas da educação e o estágio da desapropriação em Marabá.",
       "e_mais": 4,
       "precedentes": 1
+    },
+    {
+      "numero": 16,
+      "data": "2026-12-14",
+      "file": "edicoes/2026-12-14.html",
+      "titulo": "Passagens comerciais da Operação Acolhida caem pela metade em um ano",
+      "em_destaque": "As passagens comerciais da Operação Acolhida, os gastos de hospedagem na COP31, a execução de obras da transposição, os pagamentos por conservação na Amazônia e a educação escolar indígena no Espírito Santo.",
+      "e_mais": 4,
+      "precedentes": 1
     }
   ],
-  "last_run_date": "2026-12-07"
+  "last_run_date": "2026-12-14"
 }
