@@ -1,0 +1,23 @@
+{
+  "id_pedido": "12070089",
+  "protocolo": "48003.023029/2026-11",
+  "orgao": "ANEEL – Agência Nacional de Energia Elétrica",
+  "data_registro": "2026-11-20",
+  "data_resposta": "2026-12-14",
+  "decisao": "Acesso Concedido",
+  "resumo_solicitacao": "-",
+  "pedido": "Solicito, por ano de 2022, 2023, 2024 e 2025, os valores agregados, em reais, de:  1. recolhimento e aplicação obrigatória em Pesquisa, Desenvolvimento e Inovação (PDI) pelas empresas do setor elétrico, nos termos da Lei nº 9.991/2000, discriminando, se disponível, a parcela aplicada diretamente pelas empresas (programa regulado pela ANEEL), a destinada ao FNDCT e a destinada ao MME,  2. o valor total reconhecido pela ANEEL como investimento realizado em PDI no ano (projetos avaliados e reconhecidos).  Caso o dado agregado não exista em relatório, peço a indicação da base ou do sistema oficial de onde ele possa ser obtido, ou a planilha de origem. Pode ser enviado por e-mail, em formato aberto (CSV ou planilha).",
+  "resposta": "Prezado cidadão,  O Serviço de Informações ao Cidadão (SIC) da Agência Nacional de Energia Elétrica \u0013 ANEEL agradece o seu contato e, em atenção à sua solicitação de 48003.023029/2026-11, referente a informações sobre valores agregados no âmbito do Programa de Pesquisa, Desenvolvimento e Inovação (PDI), informamos que:  Com relação ao item 1, que envolve pedido de acesso aos valores aplicados (PDI ANEEL) e recolhidos (FNDCT e MME) pelas empresas de energia elétrica nos anos de 2022, 2023, 2024 e 2025, informamos: a) PDI ANEEL: R$ 919.014.608,51 (2022), R$ 927.260.419,02 (2023), R$ 1.001.591.054,13 (2024), R$ 978.639.030,19 (2025), b) FNDCT: R$ 841.532.250,32 (2022), R$ 1.003.516.282,66 (2023), R$ 829.067.237,47 (2024), R$ 1.050.405.677,25 (2025), c) MME: R$ 422.392.227,96 (2022), R$ 492.218.642,75 (2023), R$ 419.072.319,67 (2024), R$ 530.917.979,55 (2025). Destacamos que esses foram os valores informados pelas empresas de energia elétrica.  Com relação ao item 2, que envolve pedido de acesso aos valores reconhecidos pela ANEEL, após a avaliação final de cada projeto, informamos que não dispomos de tal informação de forma consolidada, de modo que o pedido se caracteriza como  demanda que envolve trabalho adicional , motivo pelo qual não poderá ser atendido, diante da força de trabalho e das obrigações atuais da Agência.  Entretanto, informamos que o resultado da avaliação final de cada projeto de P&D é publicado pela ANEEL no Diário Oficial da União por meio de Despacho, contendo os valores reconhecidos e/ou glosados em cada projeto.  Ressaltamos que tais Despachos também podem ser consultados no portal https://leis.org/aneel, onde o próprio Requerente pode fazer as buscas que lhe convenha, por empresa, por código de projeto ou por qualquer outra palavra-chave.  Colocamo-nos à disposição para eventuais dúvidas.  Visite nosso endereço eletrônico para mais informações: www.aneel.gov.br  Informamos ainda que há a possibilidade de interposição, ao Superintendente de Inovação e Transição Energética \u0013 STE, de recurso por meio do sistema no prazo de 10 (dez) dias, conforme disposto no art. 15 da Lei nº 12.527/2011.  Participe da nossa pesquisa de satisfação para que possamos melhorar nosso atendimento. Sua opinião é importante para o serviço público!  Atenciosamente,  Serviço de Informações ao Cidadão Superintendência de Inovação e Transição Energética \u0013 STE Agência Nacional de Energia Elétrica \u0013 ANEEL www.aneel.gov.br/acessoainformacao",
+  "resposta_cortada": false,
+  "anexos_informados_pela_cgu": [],
+  "proveniencia": {
+    "editor": "A LAI que pegou",
+    "tipo": "Cópia de textos da base pública da CGU; não é uma página da CGU.",
+    "registro_oficial": "https://informabr.cgu.gov.br/busca/12070089",
+    "zip_oficial": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+    "arquivo_csv": "20261219_Pedidos_csv_2026.csv",
+    "zip_sha256": "dc8ef5917021ed4b6bd5bca007c4fc2f3ae2c8be393ce0ecedbccc1657ced77f",
+    "edicao": "2026-12-21",
+    "anexos": "A lista abaixo não significa que os arquivos foram abertos ou arquivados."
+  }
+}

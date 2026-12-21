@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T08:04:52.756372+00:00",
+  "last_run": "2026-12-21T08:00:01.500912+00:00",
   "last_run_status": "success",
   "last_run_note": "5 pedidos e 1 precedentes verificados",
   "schedule": "semanal, às segundas 08:00 Europe/London, desde 05/10/2026",
@@ -147,7 +147,16 @@
       "em_destaque": "As passagens comerciais da Operação Acolhida, os gastos de hospedagem na COP31, a execução de obras da transposição, os pagamentos por conservação na Amazônia e a educação escolar indígena no Espírito Santo.",
       "e_mais": 4,
       "precedentes": 1
+    },
+    {
+      "numero": 17,
+      "data": "2026-12-21",
+      "file": "edicoes/2026-12-21.html",
+      "titulo": "Projetos paradesportivos captam menos de 12% do incentivo federal ao esporte",
+      "em_destaque": "A parcela do paradesporto na captação incentivada, a expansão dos registros dos conselhos tutelares em SC, a formalização do plano contra o trabalho escravo, as pontes de Candelária e os recursos de pesquisa no setor elétrico.",
+      "e_mais": 4,
+      "precedentes": 1
     }
   ],
-  "last_run_date": "2026-12-14"
+  "last_run_date": "2026-12-21"
 }

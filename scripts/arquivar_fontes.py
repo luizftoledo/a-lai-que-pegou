@@ -55,10 +55,10 @@ def main():
         # Suprime somente a assinatura pessoal do solicitante, quando sinalizada
         # pela revisão editorial. A íntegra substantiva do pedido é preservada.
         if item.get('privacy_omit_request_signature'):
-            marker = 'Desde já agradeço,'
+            marker = item.get('privacy_signature_marker', 'Desde já agradeço,')
             if marker not in record['pedido']:
                 raise ValueError('Assinatura pessoal não localizada: ' + pid)
-            record['pedido'] = record['pedido'].split(marker, 1)[0].rstrip() + ' [Assinatura e contato pessoal do solicitante suprimidos.]'
+            record['pedido'] = record['pedido'].rsplit(marker, 1)[0].rstrip() + ' [Assinatura e contato pessoal do solicitante suprimidos.]'
             record['proveniencia']['privacidade'] = 'Apenas a assinatura final com nome e contato pessoal do solicitante foi suprimida. O conteúdo substantivo foi preservado.'
         if len(d['DetalhamentoSolicitacao']) >= 3990:
             raise ValueError('Pedido possivelmente cortado na base: ' + pid)

@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-21",
+  "headline": "Projetos paradesportivos captam menos de 12% do incentivo federal ao esporte",
+  "deck": "A parcela do paradesporto na captação incentivada, a expansão dos registros dos conselhos tutelares em SC, a formalização do plano contra o trabalho escravo, as pontes de Candelária e os recursos de pesquisa no setor elétrico.",
+  "items": [
+    {
+      "topic": "Esporte",
+      "headline": "Projetos paradesportivos captam menos de 12% do incentivo federal ao esporte",
+      "summary": "O Ministério do Esporte informou que projetos classificados como paradesportivos, ou como desportivos e paradesportivos ao mesmo tempo, captaram R$ 731,9 milhões, 11,67% dos R$ 6,27 bilhões captados no decênio consultado. O ministério registra R$ 23,64 bilhões autorizados a captar, mas classifica autorizações pelo ano de apresentação do projeto e aportes pelo ano de recebimento. Esses dois totais não medem a taxa de sucesso da mesma carteira. Os dados de 2026 vão até 30 de novembro.",
+      "why_now": "Em 16 de dezembro, o Congresso aprovou um projeto que preserva o incentivo ao esporte e ao paradesporto de um corte linear de benefícios tributários. A resposta mostra como a captação se distribuiu antes da mudança.",
+      "pitch": "Pedir a série anual por projeto e modalidade, com os aportes separados por patrocinador, estado e data. Conferir quanto chega a projetos exclusivamente paradesportivos, sem atribuir o valor total de um projeto misto a uma só modalidade.",
+      "evidence": "R$ 731.850.481,29 para projetos classificados como Paradesportivo ou Desportivo, Paradesportivo; 11,67% de R$ 6.272.781.879,90 captados. Autorizados: R$ 23.638.046.556,95.",
+      "attachment_review": "O link da planilha retornou HTML nas duas tentativas. Valores e critérios estão no texto; não foram usadas linhas da planilha.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12099007",
+      "protocol": "58000.001417/2026-17",
+      "response_date": "2026-12-17",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 3,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Incentivo fiscal federal com captação em todo o país.",
+          "efeito": "Mostra a parcela efetivamente captada por projetos que atendem ao paradesporto.",
+          "solidez": "A resposta identifica totais, classificação e data de corte.",
+          "atualidade": "Plenários deliberaram sobre o incentivo em 16 de dezembro.",
+          "clareza": "O percentual pode ser lido como parcela do total de aportes."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "coverage_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores"
+      ],
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-21/12099007.html"
+    },
+    {
+      "topic": "Infância",
+      "headline": "Sistema dos conselhos tutelares passa de 72 para 289 municípios com registros em SC",
+      "summary": "Em 2019, conselhos tutelares de 72 municípios catarinenses fizeram 13.816 registros no sistema federal. De janeiro a 24 de novembro de 2026, foram 179.459 registros em 289 dos 295 municípios, informou o Ministério dos Direitos Humanos e da Cidadania. O dado mede uso do sistema, inclui diferentes tipos de registro e não permite concluir que as violações aumentaram na mesma proporção.",
+      "why_now": "Em 14 de dezembro, a assistência social do estado informou que capacitou conselheiros de 240 municípios para usar o sistema. O recorte da LAI mostra a cobertura alcançada e a distância em relação a 2019.",
+      "pitch": "Pedir a identificação dos seis municípios sem registros no recorte de 2026 e perguntar se usam outro sistema. Verificar se a nova plataforma, disponibilizada em 2024, mudou o volume ou os tipos de ocorrência registrados.",
+      "evidence": "Em 2019, 81 conselhos, 72 municípios e 13.816 registros; de 01/01 a 24/11/2026, 305 conselhos, 289 municípios e 179.459 registros. A contagem não se restringe a violações.",
+      "attachment_review": "Os links do PDF e da planilha retornaram HTML nas duas tentativas. Comparação e definição do indicador estão no texto da resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12033288",
+      "protocol": "00105.005952/2026-99",
+      "response_date": "2026-12-15",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Levanta a cobertura de um sistema público nos municípios de todo o estado.",
+          "efeito": "A cobertura afeta o diagnóstico das violações de direitos da infância.",
+          "solidez": "Números e definição do indicador foram informados pelo órgão.",
+          "atualidade": "O estado divulgou uma atualização de capacitação em 14 de dezembro.",
+          "clareza": "A comparação indica municípios com registro, sem confundir com incidência."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.sas.sc.gov.br/index.php/noticias/2902-capacitacoes-da-assistencia-social-fortalecem-a-atuacao-dos-conselhos-tutelares-e-chegam-a-mais-de-800-profissionais",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-21/12033288.html"
+    },
+    {
+      "topic": "Trabalho",
+      "headline": "Plano contra o trabalho escravo segue sem publicação quase um ano após aprovação",
+      "summary": "O Ministério dos Direitos Humanos e da Cidadania informou em 16 de dezembro que o terceiro Plano Nacional para a Erradicação do Trabalho Escravo, aprovado pela comissão nacional em janeiro, ainda passava por articulação entre ministérios para formalização normativa. A pasta também disse que não localizou o relatório de avaliação do primeiro plano e indicou onde consultar o relatório do segundo.",
+      "why_now": "Na véspera da resposta, o ministério divulgou orientações às comissões estaduais. A formalização do plano nacional é uma etapa distinta e ainda não tinha sido concluída na data da resposta.",
+      "pitch": "Pedir a versão aprovada, o número do processo de formalização, as áreas que ainda precisam se manifestar e a previsão de publicação. Verificar quais metas já têm órgão responsável e orçamento.",
+      "evidence": "A resposta de 16/12 registra aprovação pela Conatrae em janeiro de 2026, articulação interministerial para formalização e ausência de publicação oficial até aquela data.",
+      "attachment_review": "O PDF indicado como cópia da própria resposta retornou HTML nas duas tentativas. A situação do plano e a referência à ata constam no texto.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12043912",
+      "protocol": "00105.005977/2026-92",
+      "response_date": "2026-12-16",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 3,
+          "efeito": 3,
+          "solidez": 2,
+          "atualidade": 3,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "Plano nacional de enfrentamento ao trabalho escravo.",
+          "efeito": "A formalização afeta o acompanhamento de metas de proteção e prevenção.",
+          "solidez": "O órgão confirma a etapa, sem apresentar cronograma.",
+          "atualidade": "Divulgação de guia federal para comissões estaduais na semana da resposta.",
+          "clareza": "Distingue aprovação na comissão de publicação oficial."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/ministerio-dos-direitos-humanos-e-da-cidadania-divulga-guia-para-criacao-e-fortalecimento-das-comissoes-estaduais-de-erradicacao-do-trabalho-escravo",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-21/12043912.html"
+    },
+    {
+      "topic": "Reconstrução",
+      "headline": "União identifica processo correto da devolução de verba de pontes em Candelária",
+      "summary": "O Ministério da Integração informou que o processo citado pela prefeitura em nota sobre as pontes era de Cerro Branco, não de Candelária. A devolução de R$ 573.224,98 ficou registrada em outro processo, que autorizou ações de restabelecimento em 11 pontes de Candelária e repassou R$ 1.138.452,45 em setembro de 2024. A resposta esclarece o vínculo contábil e não é conclusão sobre a investigação da Polícia Federal.",
+      "why_now": "A resposta corrige uma divergência documental que apareceu depois que a Polícia Federal abriu, em novembro, investigação sobre as contratações para reconstruir pontes após as enchentes.",
+      "pitch": "Buscar a ordem bancária 2024OB001427 e a guia SEI 6883573 no processo identificado pelo ministério. Conciliar o valor transferido, a devolução e a ordem de serviço de cada ponte investigada.",
+      "evidence": "Processo 59052.029852/2024-00: Cerro Branco. Processo 59052.027985/2024-33: R$ 1.138.452,45 transferidos a Candelária em 04/09/2024, com devolução de R$ 573.224,98 vinculada em 20/07/2026.",
+      "attachment_review": "A pasta SharePoint indicada retornou HTTP 403 nas duas tentativas. Identificação dos processos, ordem bancária e valores constam da resposta. Não foi consultado o teor da prestação de contas.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12136294",
+      "protocol": "59009.001116/2026-76",
+      "response_date": "2026-12-16",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "Recorte de obras em um município atingido pelas enchentes.",
+          "efeito": "Os repasses financiaram a recuperação de ligações usadas pela comunidade.",
+          "solidez": "O ministério identifica os processos, valores e ordem bancária.",
+          "atualidade": "Investigação aberta pela Polícia Federal em novembro ganhou dados em dezembro.",
+          "clareza": "A comparação entre dois processos explica a correção documental."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-apura-fraudes-com-recursos-federais-na-reconstrucao-de-pontes-em-candelaria-rs/",
+      "privacy_omit_request_signature": true,
+      "privacy_signature_marker": "Atenciosamente,",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-21/12136294.html"
+    },
+    {
+      "topic": "Energia",
+      "headline": "Setor elétrico declara R$ 2,56 bilhões em pesquisa e inovação e repasses em 2025",
+      "summary": "Segundo a Aneel, em 2025 as elétricas informaram R$ 978,6 milhões aplicados no programa de pesquisa e inovação regulado pela agência, R$ 1,05 bilhão recolhido ao Fundo Nacional de Desenvolvimento Científico e Tecnológico e R$ 530,9 milhões recolhidos ao Ministério de Minas e Energia. A soma dos três valores declarados é R$ 2,56 bilhões. A agência afirma não ter um total consolidado do que foi reconhecido depois da avaliação final de cada projeto.",
+      "why_now": "A agência atualizou em dezembro a página do programa para ampliar a transparência. Os totais declarados ajudam a orientar a checagem dos projetos e dos repasses.",
+      "pitch": "Conciliar as declarações das empresas com os recolhimentos recebidos pelo fundo e pelo ministério. Somar separadamente os valores que a Aneel reconheceu ou glosou nos despachos de avaliação dos projetos.",
+      "evidence": "2025, valores informados pelas empresas: R$ 978.639.030,19 no programa da Aneel; R$ 1.050.405.677,25 ao FNDCT; R$ 530.917.979,55 ao MME. Soma: R$ 2.559.962.686,99.",
+      "attachment_review": "Sem anexo público listado. A série e a ressalva sobre os valores reconhecidos aparecem no campo de resposta.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12070089",
+      "protocol": "48003.023029/2026-11",
+      "response_date": "2026-12-14",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "Valores agregados de empresas do setor elétrico nacional.",
+          "efeito": "Permite acompanhar aplicação e recolhimento de recursos obrigatórios.",
+          "solidez": "Resposta entrega série com valores exatos e distingue declaração de avaliação.",
+          "atualidade": "Atualização recente da página oficial de pesquisa e inovação.",
+          "clareza": "A soma se divide em três destinos com naturezas identificadas."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-atualiza-pagina-do-programa-de-pdi-e-amplia-acesso-a-informacoes-sobre-inovacao-no-setor-eletrico",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-21/12070089.html"
+    }
+  ],
+  "precedents": [
+    {
+      "headline": "Exército identifica licitação de equipamento de hospital militar após intervenção da CGU",
+      "prior_denial": "O Exército disse que havia licitação para instalar equipamento no Hospital Central do Exército e indicou genericamente o Portal de Compras, mas omitiu o número e a unidade compradora, sem apontar fundamento legal. Em dois recursos internos, prometeu responder depois. Também não esclareceu se já existia licitação para instalar o aparelho de raios X da policlínica.",
+      "opened_information": "O Exército informou a Tomada de Preços 02/2022, processo 64325.009199/2022-75, unidade compradora 160301 e termo de contrato 08/2022. Para a Policlínica Militar do Rio, esclareceu que o processo ainda não estava concluído e que os identificadores não haviam sido formalizados.",
+      "public_interest": "Os identificadores permitem localizar a contratação e conferir se a instalação de equipamento hospitalar saiu do papel.",
+      "access_status": "entrega confirmada",
+      "decision": "Em 17/02/2023, a CGU declarou perda parcial do objeto porque os dados complementares foram enviados à solicitante durante a instrução. Não houve ordem de divulgar identificadores inexistentes.",
+      "helps_with": "Ao pedir dados de compras, especifique número do processo, edital, contrato e unidade compradora. Se o órgão remeter a um portal genérico ou prometer resposta sem entregar esses campos, indique exatamente o que falta no recurso.",
+      "source_url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/02/cgu-conclui-analise-de-22-recursos-sobre-sigilos-impostos-a-informacoes-publicas/parecer-3",
+      "decision_date": "2023-02-17",
+      "protocol": "60143.008289/2022-26",
+      "evidence": "Parecer 25/2023, § 8: “os itens ‘b’ e ‘e’ foram devidamente endereçados, por mensagem eletrônica, diretamente para a cidadã”; a decisão registra perda parcial do objeto."
+    }
+  ]
+}

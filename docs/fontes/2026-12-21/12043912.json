@@ -1,0 +1,29 @@
+{
+  "id_pedido": "12043912",
+  "protocolo": "00105.005977/2026-92",
+  "orgao": "MDHC - Ministério dos Direitos Humanos e da Cidadania",
+  "data_registro": "2026-11-17",
+  "data_resposta": "2026-12-16",
+  "decisao": "Acesso Parcialmente Concedido",
+  "resumo_solicitacao": "-",
+  "pedido": "Boa tarde! Consta que o III Plano Nacional de Erradicação do Trabalho Escravo foi aprovado em 28/01/2026, porém ainda não localizamos o documento para consulta e nem mesmo o documento de aprovação do mesmo. Também não conseguimos localizar nos sites governamentais os relatórios referentes às avaliações dos dois planos anteriores. Diante disso, solicitamos, por gentileza, os seguintes documentos:  1. III Plano Nacional de Erradicação do Trabalho Escravo e respectivo documento de aprovação (caso haja), 2. Relatório de avaliação do II Plano Nacional de Erradicação do Trabalho Escravo, 3. Relatório de avaliação do I Plano Nacional de Erradicação do Trabalho Escravo.",
+  "resposta": "Prezado(a) Cidadão(ã),   Em atendimento ao Pedido de Acesso à Informação, registrado na Plataforma  Fala.BR  sob o protocolo NUP nº 00105.005977/2026-92, após buscas internas realizadas, segue resposta elaborada.  SOLICITAÇÃO DE ACESSO AO III PLANO NACIONAL PARA A ERRADICAÇÃO DO TRABALHO ESCRAVO E AOS RELATÓRIOS FINAIS DO I E II PLANOS NACIONAIS PARA A ERRADICAÇÃO DO TRABALHO ESCRAVO.  O III Plano Nacional para a Erradicação do Trabalho Escravo foi aprovado pela Comissão Nacional para a Erradicação do Trabalho Escravo (Conatrae) em janeiro de 2026. Atualmente, encontra-se em processo de articulação interministerial para sua formalização normativa, não tendo sido publicado oficialmente até a presente data. A Ata de aprovação pela Conatrae está disponível no seguinte meio eletrônico: https://brasilparticipativo.presidencia.gov.br/assemblies/conatrae/media.   II \u0013 Relatório de avaliação do II Plano Nacional para a Erradicação do Trabalho Escravo  O Relatório Final de Avaliação do II Plano Nacional para a Erradicação do Trabalho Escravo foi aprovado pela Conatrae, por meio da Resolução nº 2, de 30 de agosto de 2021, e está disponível para consulta pública no seguinte endereço eletrônico: https://brasilparticipativo.presidencia.gov.br/assemblies/conatrae/media.  No entanto, não foi localizado relatório de avaliação do I Plano Nacional para a Erradicação do Trabalho Escravo.  O Serviço de Informação ao Cidadão esclarece que, nos termos do artigo 21 do Decreto nº 7.724, de 16 de maio de 2012, eventual recurso sobre essa resposta deve ser apresentado no prazo de dez dias.      Informamos que a resposta está disponível no campo específico de resposta no sistema Informa.BR e também segue anexa em formato PDF. A duplicidade se deve ao fato de que o arquivo em PDF possui uma formatação mais adequada, facilitando a leitura e compreensão do conteúdo.      Cabe ressaltar que a ferramenta de recurso não deve ser utilizada para especificar ou reformular pedidos. Nessas situações, é necessário preencher um novo formulário de solicitação.      Desde já, agradecemos e nos colocamos à disposição para quaisquer esclarecimentos que forem necessários.      Atenciosamente,   Serviço de Informações ao Cidadão   Ministério dos Direitos Humanos e da Cidadania \u0013 MDHC   Visite gov.br/mdh e saiba mais sobre os serviços e canais de atendimento do Ministério dos Direitos Humanos e da Cidadania.",
+  "resposta_cortada": false,
+  "anexos_informados_pela_cgu": [
+    {
+      "NomeArquivo": "SEI_6039795_Formulario_de_Resposta_ao_Cidadao.pdf",
+      "TipoAnexo": "Anexo Resposta",
+      "UrlArquivo": "https://buscalai.cgu.gov.br/PedidosLai/DetalhePedido?idAnexo=11404350&idAws=AnexosManifestacao/12043912/abea307e-99e7-4fcf-94ac-f79ad63ac5ac&fileName=SEI_6039795_Formulario_de_Resposta_ao_Cidadao.pdf&idTipoAnexo=2&handler=DownloadFile"
+    }
+  ],
+  "proveniencia": {
+    "editor": "A LAI que pegou",
+    "tipo": "Cópia de textos da base pública da CGU; não é uma página da CGU.",
+    "registro_oficial": "https://informabr.cgu.gov.br/busca/12043912",
+    "zip_oficial": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+    "arquivo_csv": "20261219_Pedidos_csv_2026.csv",
+    "zip_sha256": "dc8ef5917021ed4b6bd5bca007c4fc2f3ae2c8be393ce0ecedbccc1657ced77f",
+    "edicao": "2026-12-21",
+    "anexos": "A lista abaixo não significa que os arquivos foram abertos ou arquivados."
+  }
+}

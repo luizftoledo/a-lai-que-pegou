@@ -222,7 +222,7 @@ def render(issue):
         precedents.append(f'''<article class="precedent"><div class="eyebrow">Decisão · {br_date(p['decision_date'])}</div>
 <h3>{clean(p['headline'])}</h3><dl class="facts">
 <dt>Antes negado</dt><dd>{clean(p['prior_denial'])}</dd>
-<dt>Informação a fornecer</dt><dd>{clean(p['opened_information'])}</dd>
+<dt>Informação em disputa</dt><dd>{clean(p['opened_information'])}</dd>
 <dt>Situação</dt><dd>{clean(p['access_status'])}</dd>
 <dt>Por que importa</dt><dd>{clean(p['public_interest'])}</dd>
 <dt>O que ficou decidido</dt><dd>{clean(p['decision'])}</dd>
@@ -233,7 +233,7 @@ def render(issue):
         f'<li><a href="{clean(x["source_url"])}">{clean(x["headline"])}</a>. {clean(x["summary"])} <span class="protocol">Protocolo {clean(x["protocol"])}</span></li>'
         for x in also) + '</ul></section>') if also else ''
     n_items = len(issue['items'])
-    precedent_section = ('''<section class="section"><div class="kicker">Para o próximo pedido</div><h2>Precedentes que ajudam em outros pedidos</h2><p class="precedents-intro">Decisões em recurso que determinaram acesso a informações de interesse público antes negadas. A situação da entrega aparece em cada caso.</p>''' + ''.join(precedents) + '</section>') if precedents else ''
+    precedent_section = ('''<section class="section"><div class="kicker">Para o próximo pedido</div><h2>Precedentes que ajudam em outros pedidos</h2><p class="precedents-intro">Decisões em recurso sobre informações de interesse público antes negadas ou omitidas. A situação da entrega aparece em cada caso.</p>''' + ''.join(precedents) + '</section>') if precedents else ''
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{clean(issue['headline'])} · A LAI que pegou</title>
 <meta name="description" content="{clean(issue['deck'])}"><link rel="canonical" href="{canonical}">
