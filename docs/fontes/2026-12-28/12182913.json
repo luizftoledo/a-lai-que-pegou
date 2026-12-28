@@ -1,0 +1,23 @@
+{
+  "id_pedido": "12182913",
+  "protocolo": "60110.004148/2026-45",
+  "orgao": "MD – Ministério da Defesa",
+  "data_registro": "2026-12-07",
+  "data_resposta": "2026-12-23",
+  "decisao": "Acesso Concedido",
+  "resumo_solicitacao": "-",
+  "pedido": "Queria receber informações estatisticas sobre a atuação das forças armadas contra o garimpo ilegal na Amazônia desde 2023, especificando: - o número de operações por força, por ano e por estado e município - o número de soldados envolvidos e a duração das operações  - os resultados em termos de material destruído e apreensões Atenciosamente,",
+  "resposta": "Prezado(a) Cidadão(ã),  Ao cumprimentá-lo(a) cordialmente, reporto-me ao pedido formulado por Vossa Senhoria de NUP 60110.004148/2026-45, de 7 de dezembro de 2026.  Após consulta ao órgão competente do Ministério da Defesa, o Serviço de Informações ao Cidadão (SIC-MD)  informa que a Operação Catrimani II teve início em 1º de abril de 2024 e faz parte de uma ação conjunta entre órgãos de segurança pública, agências e Forças Armadas, coordenada pela Casa de Governo do Estado de Roraima. A operação tem como objetivo atuar de forma preventiva e repressiva contra o garimpo ilegal, os ilícitos transfronteiriços e os crimes ambientais na Terra Indígena Yanomami e conta com média diária de 400 militares.   Cumpre esclarecer que os efetivos empregados variam conforme as fases da operação, as demandas operacionais, as capacidades requeridas e os rodízios dos contingentes militares.  Desde o início da operação até o dia 17 de dezembro de 2026, foram realizadas 12.952 ações e 61.786 abordagens, que resultaram em 450 prisões. As atividades de fiscalização e repressão aos ilícitos resultaram na inutilização ou apreensão de 596 embarcações, 397.196 litros de combustível, 1.017 acampamentos, 67 aeronaves, 113 pistas clandestinas inutilizadas, 4.972 maquinários, 1.402.788 gramas de mercúrio, 115 pistas de pouso, 246.588 kg de cassiterita, 242 armamentos e 312 antenas. Os resultados tangíveis dessas ações foram estimados em R$ 844 milhões.  Caso haja alguma dúvida remanescente, este SIC-MD coloca-se à disposição para esclarecimento por meio do telefone (61) 3312-8528 e pelo endereço eletrônico sic@defesa.gov.br.     Atenciosamente,  Serviço de Informações ao Cidadão do Ministério da Defesa \u0013 SIC-MD.",
+  "resposta_cortada": false,
+  "anexos_informados_pela_cgu": [],
+  "proveniencia": {
+    "editor": "A LAI que pegou",
+    "tipo": "Cópia de textos da base pública da CGU; não é uma página da CGU.",
+    "registro_oficial": "https://informabr.cgu.gov.br/busca/12182913",
+    "zip_oficial": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+    "arquivo_csv": "20261227_Pedidos_csv_2026.csv",
+    "zip_sha256": "72f29a8e9e221c4a92936cfed8f603bccf72ea258ab4203b0977f607871a0ff1",
+    "edicao": "2026-12-28",
+    "anexos": "A lista abaixo não significa que os arquivos foram abertos ou arquivados."
+  }
+}

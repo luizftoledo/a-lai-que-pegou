@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-28",
+  "headline": "Polícia Federal registra 92 cadastros no sistema de proteção infantil online",
+  "deck": "O primeiro retrato localizado dos cadastros no sistema de proteção infantil da Polícia Federal depois do prazo inicial. A edição acompanha também as autorizações de cultivo de cannabis, as prisões em uma operação na Terra Yanomami, um repasse para Macapá e as receitas com royalties de uma universidade federal.",
+  "items": [
+    {
+      "topic": "Proteção de crianças na internet",
+      "headline": "Polícia Federal registra 92 cadastros no sistema de proteção infantil online",
+      "summary": "A Polícia Federal informou que o Nidus, sistema criado para receber avisos de violações contra crianças e adolescentes na internet, somava 92 cadastros de fornecedores em 21 de dezembro, um dia depois do prazo inicial de cadastro obrigatório. Eram 44 do Brasil, 24 dos Estados Unidos, quatro de Cingapura e 20 de outros 14 países, segundo as sedes declaradas. O total inclui cadastros não ativos. A PF não informou quantas empresas eram obrigadas a se cadastrar, então o número não mede adesão à regra.",
+      "why_now": "O prazo inicial terminou em 20 de dezembro, sem prorrogação segundo a resposta. O Ministério da Justiça havia divulgado a abertura do cadastro; a resposta traz o primeiro retrato localizado após o prazo. A PF disse em 23 de dezembro que a portaria da etapa de notificações ainda não havia sido publicada.",
+      "pitch": "Pedir à PF quantos cadastros estavam ativos, pendentes e sujeitos à obrigação. Perguntar à Autoridade Nacional de Proteção de Dados quantos casos de descumprimento ela recebeu e qual o calendário da etapa de notificações.",
+      "evidence": "Item 1 da resposta: em 21/12/2026 havia 92 cadastros, incluindo os não ativos: Brasil (44), Estados Unidos (24), Cingapura (4) e outros 14 países (20). O item 9 registra fim do prazo inicial em 20/12/2026 e ausência de prorrogação.",
+      "attachment_review": "Sem anexo público listado nas tabelas de pedidos e de vínculos da CGU. Pedido e resposta completos lidos no CSV oficial.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12176770",
+      "protocol": "08231.006018/2026-51",
+      "response_date": "2026-12-23",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 3,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "A política alcança crianças e adolescentes que usam serviços digitais no país.",
+          "efeito": "O cadastro prepara o recebimento de comunicações sobre violações graves.",
+          "solidez": "A PF entregou total, distribuição geográfica, data de corte e ressalva sobre cadastros não ativos.",
+          "atualidade": "O dado foi medido no dia seguinte ao prazo de cadastro obrigatório.",
+          "clareza": "O total é apresentado como cadastros, com a ressalva sobre adesão."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12176770.html"
+    },
+    {
+      "topic": "Cannabis medicinal e pesquisa",
+      "headline": "Anvisa chega a dezembro sem autorizar cultivo de cannabis sob as novas regras",
+      "summary": "Até 1º de dezembro, nenhuma pessoa jurídica havia recebido Autorização Especial da Anvisa para cultivar cannabis com base nas duas resoluções de 2026 voltadas à pesquisa e aos fins medicinais e farmacêuticos. O balanço não abrange o cultivo amparado por decisões judiciais. Em separado, a Anvisa disse em 9 de dezembro que o edital para selecionar associações de pacientes para o programa experimental ainda estava em preparação.",
+      "why_now": "O recorte dá uma medida concreta da implementação das novas regras. Na semana passada, decisão do Tribunal Regional Federal da 3ª Região que prorrogou o cultivo de uma associação em Mato Grosso do Sul até a abertura do programa ou o julgamento final voltou a pôr o calendário em discussão.",
+      "pitch": "Solicitar o número de pedidos de Autorização Especial, os estágios, indeferimentos e datas por resolução, além de pedir à Anvisa a previsão de publicação do edital para associações e ouvir pacientes e pesquisadores.",
+      "evidence": "Na resposta de 09/12, a Quinta Diretoria registra que, até 01/12/2026, nenhuma pessoa jurídica havia recebido Autorização Especial para cultivo com base nas RDCs 1.012 e 1.013 de 2026. Diz também que o chamamento experimental se encontrava em fase preparatória.",
+      "attachment_review": "Sem anexo público listado nas tabelas de pedidos e de vínculos da CGU. Pedido e resposta completos lidos no CSV oficial.",
+      "source_url": "https://informabr.cgu.gov.br/busca/11991826",
+      "protocol": "25072.073323/2026-47",
+      "response_date": "2026-12-09",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "Pacientes, pesquisadores e entidades de diferentes estados são atingidos pela implementação.",
+          "efeito": "A autorização influencia a pesquisa e a oferta futura de produtos medicinais.",
+          "solidez": "A Anvisa entregou balanço explícito de zero autorizações com corte e regras identificadas.",
+          "atualidade": "A judicialização do cultivo associativo reapareceu no noticiário em dezembro.",
+          "clareza": "A contagem é direta, mas exige distinguir os regimes regulatório e judicial."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "context_url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/rdcs-no-1-012-2026-e-no-1-013-2026",
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/11991826.html"
+    },
+    {
+      "topic": "Garimpo na Terra Indígena Yanomami",
+      "headline": "Operação contra garimpo na Terra Yanomami chega a 450 prisões, diz Defesa",
+      "summary": "O Ministério da Defesa informou 450 prisões e 61.786 abordagens desde o início da Operação Catrimani II, em abril de 2024, até 17 de dezembro de 2026. Segundo a pasta, a operação conjunta tem média diária de 400 militares, com efetivo variável. São totais acumulados da operação, que também atua contra ilícitos transfronteiriços e crimes ambientais. O documento não informa quantas prisões se referem especificamente ao garimpo nem quantas resultaram em condenação.",
+      "why_now": "O balanço divulgado na semana passada destacou a interdição das pistas identificadas no território. A resposta de 23 de dezembro agrega o total de prisões e abordagens da operação, outro indicador para avaliar o resultado das ações.",
+      "pitch": "Pedir a série de prisões e abordagens por mês, município e tipo de ocorrência. Cruzar com dados da Polícia Federal e do Ministério Público Federal sobre inquéritos e denúncias, além de ouvir lideranças yanomami sobre efeitos observados no território.",
+      "evidence": "O Ministério da Defesa informa que a operação começou em 01/04/2024 e, até 17/12/2026, somou 12.952 ações, 61.786 abordagens e 450 prisões. O texto informa média diária de 400 militares e ressalva que o efetivo varia.",
+      "attachment_review": "Sem anexo público listado nas tabelas de pedidos e de vínculos da CGU. Pedido e resposta completos lidos no CSV oficial.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12182913",
+      "protocol": "60110.004148/2026-45",
+      "response_date": "2026-12-23",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 3,
+          "clareza": 2
+        },
+        "motivos": {
+          "alcance": "A operação abrange território indígena que se estende por Roraima e Amazonas.",
+          "efeito": "O dado mede parte da atuação pública contra crimes no território.",
+          "solidez": "A resposta oferece total, período e recorte preciso da operação conjunta.",
+          "atualidade": "O balanço territorial da operação voltou ao noticiário nesta última semana.",
+          "clareza": "A contagem de prisões é direta e exige distingui-la de processos e condenações."
+        },
+        "cobertura": "coberto_sem_o_dado",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12182913.html"
+    },
+    {
+      "topic": "Mobilidade em Macapá",
+      "headline": "Falta de repasse federal trava pagamento de obra viária em Macapá",
+      "summary": "Em 16 de dezembro, o Ministério das Cidades informou que o contrato de pavimentação de vias de Macapá ainda não havia recebido dinheiro federal na conta vinculada, apesar de ter autorização para início de obra desde abril. Segundo a Caixa, a falta de crédito era o único impedimento identificado para desbloquear valores, entre eles R$ 493.535,58 de repasse do primeiro boletim de medição. O ministério citou limite reduzido de pagamentos autorizado pelo Tesouro. A informação se refere a esse contrato, que é objeto de questionamentos sobre acessibilidade no bairro Perpétuo Socorro.",
+      "why_now": "A resposta confirma que a falta de repasse persistia em dezembro, depois de a Caixa já ter informado a ausência de crédito em setembro, segundo consta no pedido. O ministério disse que ainda negociava a ampliação do limite financeiro.",
+      "pitch": "Consultar a operação 1092758-42 no Transferegov.br para verificar eventual pagamento após a resposta, pedir os boletins e o cronograma à Prefeitura e verificar com moradores quais trechos ficaram sem acesso adequado.",
+      "evidence": "A Caixa, citada na resposta, registra autorização de início em 29/04/2026, ausência de crédito e de desbloqueios em 16/12, e R$ 493.535,58 como parcela federal do primeiro boletim de medição. A área financeira informa limite de pagamentos reduzido.",
+      "attachment_review": "Pedido e resposta completos lidos no CSV. A base lista um vídeo anexado ao pedido, sem anexo à resposta. O link do vídeo devolveu HTML em duas tentativas, em vez do arquivo. Nenhuma afirmação sobre o estado físico da obra depende do vídeo.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12148791",
+      "protocol": "80002.003495/2026-95",
+      "response_date": "2026-12-16",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 2,
+          "efeito": 3,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "A obra interessa a moradores de um bairro da capital e a pessoas com mobilidade reduzida.",
+          "efeito": "O atraso afeta o pagamento de obra de mobilidade e o uso das vias.",
+          "solidez": "O ministério e a Caixa identificam valor, etapa e obstáculo financeiro.",
+          "atualidade": "A resposta de dezembro atualiza a pendência registrada em setembro.",
+          "clareza": "O fato cabe em uma frase e é delimitado ao contrato de pavimentação."
+        },
+        "cobertura": "nao_coberto",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12148791.html"
+    },
+    {
+      "topic": "Universidade e inovação",
+      "headline": "Universidade federal gaúcha informa R$ 143 mil em royalties, ante R$ 1 milhão",
+      "summary": "A Universidade Federal do Rio Grande do Sul informou R$ 143.114,75 de royalties em 2026, ante R$ 1.079.141,35 em 2025. O valor de 2026 foi informado em 22 de dezembro, antes do fechamento do ano. A universidade listou seis tecnologias licenciadas no ano, contra nenhuma em 2024 e 2025. Licenciamentos novos e royalties recebidos medem coisas diferentes: a resposta não vincula os pagamentos aos contratos assinados no mesmo ano.",
+      "why_now": "A resposta de fim de ano traz um recorte que permite comparar receita de royalties com o número de novos licenciamentos. A diferença sugere verificar o fechamento contábil e quando os contratos começam a gerar pagamentos.",
+      "pitch": "Solicitar a série fechada de royalties, os valores por contrato e tecnologia, as datas de vencimento dos pagamentos e quanto ficou com a universidade e com os inventores.",
+      "evidence": "A Secretaria de Desenvolvimento Tecnológico informou, em 22/12, royalties de R$ 1.079.141,35 para 2025 e R$ 143.114,75 para 2026. No mesmo texto constam zero tecnologias licenciadas em 2024 e em 2025, e seis em 2026.",
+      "attachment_review": "Sem anexo público listado nas tabelas de pedidos e de vínculos da CGU. Pedido e resposta completos lidos no CSV oficial.",
+      "source_url": "https://informabr.cgu.gov.br/busca/12241925",
+      "protocol": "23546.174862/2026-53",
+      "response_date": "2026-12-22",
+      "open_data_url": "https://dadosabertos-download.cgu.gov.br/FalaBR/Arquivos_FalaBR_Filtrado/Arquivos_csv_2026.zip",
+      "relevancia": {
+        "pontos": {
+          "alcance": 1,
+          "efeito": 2,
+          "solidez": 3,
+          "atualidade": 2,
+          "clareza": 3
+        },
+        "motivos": {
+          "alcance": "O recorte é de uma universidade federal e de suas parcerias de pesquisa.",
+          "efeito": "Os dados medem o retorno financeiro do licenciamento de tecnologia de uma instituição pública.",
+          "solidez": "A resposta traz valores exatos por ano e contagem de novos licenciamentos.",
+          "atualidade": "O balanço de dezembro antecede o fechamento contábil anual.",
+          "clareza": "A comparação é direta e explicita a diferença entre recebimento e licença."
+        },
+        "cobertura": "nao_coberto",
+        "verificado_por": "dados_abertos"
+      },
+      "transcript_url": "https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12241925.html"
+    }
+  ],
+  "precedents": [
+    {
+      "headline": "CGU determina acesso a notas fiscais do cartão corporativo da Presidência",
+      "prior_denial": "A Secretaria-Geral da Presidência negou o detalhamento com base na restrição temporária de segurança do art. 24, § 2º, da LAI. Depois do fim do mandato, invocou o trabalho adicional para extrair notas fiscais dispersas em processos físicos.",
+      "opened_information": "Acesso presencial, por agendamento, a documentos e notas fiscais do cartão corporativo da Presidência de 2019 a 2022, resguardados os dados pessoais de terceiros. A decisão também mandou entregar a planilha dos gastos de 20 a 31 de dezembro de 2022.",
+      "public_interest": "As notas fiscais permitem conferir quais itens foram pagos com recursos públicos. A planilha permite verificar as despesas dos últimos dias do mandato.",
+      "access_status": "entrega determinada",
+      "decision": "Em 24/02/2023, a CGU deu provimento parcial e fixou 30 dias a contar da publicação. A planilha anterior, até 19/12/2022, já havia sido disponibilizada durante o recurso. Não foi localizado comprovante público do cumprimento quanto às notas fiscais ou à planilha dos dias restantes.",
+      "helps_with": "Quando o órgão invocar trabalhos adicionais por documentos em papel, peça acesso aos originais por agendamento e cópia das folhas identificadas, com ocultação dos dados protegidos. Se a negativa se apoiar em sigilo por segurança ligado ao mandato, pergunte quando vence e recorra se ele já tiver vencido.",
+      "source_url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/02/mais-sete-recursos-sobre-sigilos-a-informacoes-publicas-sao-analisados-pela-cgu/parecer-5.pdf",
+      "protocol": "00137.018422/2022-18",
+      "decision_date": "2023-02-24",
+      "evidence": "Parecer 48/2023, p. 6, item b da decisão: “Acesso, por meio de prévio agendamento anterior, dos documentos e das notas fiscais”. O item a determina a planilha de 20 a 31/12/2022 e a decisão dá prazo de 30 dias."
+    }
+  ]
+}

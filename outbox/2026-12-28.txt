@@ -1,0 +1,55 @@
+A LAI que pegou
+Edição de 28/12/2026
+
+Polícia Federal registra 92 cadastros no sistema de proteção infantil online
+O primeiro retrato localizado dos cadastros no sistema de proteção infantil da Polícia Federal depois do prazo inicial. A edição acompanha também as autorizações de cultivo de cannabis, as prisões em uma operação na Terra Yanomami, um repasse para Macapá e as receitas com royalties de uma universidade federal.
+
+Edição na web: https://luizftoledo.github.io/a-lai-que-pegou/edicoes/2026-12-28.html
+
+Polícia Federal registra 92 cadastros no sistema de proteção infantil online
+A Polícia Federal informou que o Nidus, sistema criado para receber avisos de violações contra crianças e adolescentes na internet, somava 92 cadastros de fornecedores em 21 de dezembro, um dia depois do prazo inicial de cadastro obrigatório. Eram 44 do Brasil, 24 dos Estados Unidos, quatro de Cingapura e 20 de outros 14 países, segundo as sedes declaradas. O total inclui cadastros não ativos. A PF não informou quantas empresas eram obrigadas a se cadastrar, então o número não mede adesão à regra.
+Por que agora: O prazo inicial terminou em 20 de dezembro, sem prorrogação segundo a resposta. O Ministério da Justiça havia divulgado a abertura do cadastro; a resposta traz o primeiro retrato localizado após o prazo. A PF disse em 23 de dezembro que a portaria da etapa de notificações ainda não havia sido publicada.
+O que perguntar em seguida: Pedir à PF quantos cadastros estavam ativos, pendentes e sujeitos à obrigação. Perguntar à Autoridade Nacional de Proteção de Dados quantos casos de descumprimento ela recebeu e qual o calendário da etapa de notificações.
+Pedido e resposta: https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12176770.html
+Registro no InformaBR: https://informabr.cgu.gov.br/busca/12176770
+Contexto oficial: https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-empresas-tem-60-dias-para-fazer-cadastro-no-sistema-nidus-da-policia-federal
+
+Anvisa chega a dezembro sem autorizar cultivo de cannabis sob as novas regras
+Até 1º de dezembro, nenhuma pessoa jurídica havia recebido Autorização Especial da Anvisa para cultivar cannabis com base nas duas resoluções de 2026 voltadas à pesquisa e aos fins medicinais e farmacêuticos. O balanço não abrange o cultivo amparado por decisões judiciais. Em separado, a Anvisa disse em 9 de dezembro que o edital para selecionar associações de pacientes para o programa experimental ainda estava em preparação.
+Por que agora: O recorte dá uma medida concreta da implementação das novas regras. Na semana passada, decisão do Tribunal Regional Federal da 3ª Região que prorrogou o cultivo de uma associação em Mato Grosso do Sul até a abertura do programa ou o julgamento final voltou a pôr o calendário em discussão.
+O que perguntar em seguida: Solicitar o número de pedidos de Autorização Especial, os estágios, indeferimentos e datas por resolução, além de pedir à Anvisa a previsão de publicação do edital para associações e ouvir pacientes e pesquisadores.
+Pedido e resposta: https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/11991826.html
+Registro no InformaBR: https://informabr.cgu.gov.br/busca/11991826
+Contexto oficial: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/rdcs-no-1-012-2026-e-no-1-013-2026
+
+Operação contra garimpo na Terra Yanomami chega a 450 prisões, diz Defesa
+O Ministério da Defesa informou 450 prisões e 61.786 abordagens desde o início da Operação Catrimani II, em abril de 2024, até 17 de dezembro de 2026. Segundo a pasta, a operação conjunta tem média diária de 400 militares, com efetivo variável. São totais acumulados da operação, que também atua contra ilícitos transfronteiriços e crimes ambientais. O documento não informa quantas prisões se referem especificamente ao garimpo nem quantas resultaram em condenação.
+Por que agora: O balanço divulgado na semana passada destacou a interdição das pistas identificadas no território. A resposta de 23 de dezembro agrega o total de prisões e abordagens da operação, outro indicador para avaliar o resultado das ações.
+O que perguntar em seguida: Pedir a série de prisões e abordagens por mês, município e tipo de ocorrência. Cruzar com dados da Polícia Federal e do Ministério Público Federal sobre inquéritos e denúncias, além de ouvir lideranças yanomami sobre efeitos observados no território.
+Pedido e resposta: https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12182913.html
+Registro no InformaBR: https://informabr.cgu.gov.br/busca/12182913
+
+Falta de repasse federal trava pagamento de obra viária em Macapá
+Em 16 de dezembro, o Ministério das Cidades informou que o contrato de pavimentação de vias de Macapá ainda não havia recebido dinheiro federal na conta vinculada, apesar de ter autorização para início de obra desde abril. Segundo a Caixa, a falta de crédito era o único impedimento identificado para desbloquear valores, entre eles R$ 493.535,58 de repasse do primeiro boletim de medição. O ministério citou limite reduzido de pagamentos autorizado pelo Tesouro. A informação se refere a esse contrato, que é objeto de questionamentos sobre acessibilidade no bairro Perpétuo Socorro.
+Por que agora: A resposta confirma que a falta de repasse persistia em dezembro, depois de a Caixa já ter informado a ausência de crédito em setembro, segundo consta no pedido. O ministério disse que ainda negociava a ampliação do limite financeiro.
+O que perguntar em seguida: Consultar a operação 1092758-42 no Transferegov.br para verificar eventual pagamento após a resposta, pedir os boletins e o cronograma à Prefeitura e verificar com moradores quais trechos ficaram sem acesso adequado.
+Pedido e resposta: https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12148791.html
+Registro no InformaBR: https://informabr.cgu.gov.br/busca/12148791
+
+Universidade federal gaúcha informa R$ 143 mil em royalties, ante R$ 1 milhão
+A Universidade Federal do Rio Grande do Sul informou R$ 143.114,75 de royalties em 2026, ante R$ 1.079.141,35 em 2025. O valor de 2026 foi informado em 22 de dezembro, antes do fechamento do ano. A universidade listou seis tecnologias licenciadas no ano, contra nenhuma em 2024 e 2025. Licenciamentos novos e royalties recebidos medem coisas diferentes: a resposta não vincula os pagamentos aos contratos assinados no mesmo ano.
+Por que agora: A resposta de fim de ano traz um recorte que permite comparar receita de royalties com o número de novos licenciamentos. A diferença sugere verificar o fechamento contábil e quando os contratos começam a gerar pagamentos.
+O que perguntar em seguida: Solicitar a série fechada de royalties, os valores por contrato e tecnologia, as datas de vencimento dos pagamentos e quanto ficou com a universidade e com os inventores.
+Pedido e resposta: https://luizftoledo.github.io/a-lai-que-pegou/fontes/2026-12-28/12241925.html
+Registro no InformaBR: https://informabr.cgu.gov.br/busca/12241925
+
+PRECEDENTES QUE AJUDAM EM OUTROS PEDIDOS
+
+CGU determina acesso a notas fiscais do cartão corporativo da Presidência
+Antes negado: A Secretaria-Geral da Presidência negou o detalhamento com base na restrição temporária de segurança do art. 24, § 2º, da LAI. Depois do fim do mandato, invocou o trabalho adicional para extrair notas fiscais dispersas em processos físicos.
+Informação a fornecer: Acesso presencial, por agendamento, a documentos e notas fiscais do cartão corporativo da Presidência de 2019 a 2022, resguardados os dados pessoais de terceiros. A decisão também mandou entregar a planilha dos gastos de 20 a 31 de dezembro de 2022.
+Situação: entrega determinada
+Interesse público: As notas fiscais permitem conferir quais itens foram pagos com recursos públicos. A planilha permite verificar as despesas dos últimos dias do mandato.
+Decisão: Em 24/02/2023, a CGU deu provimento parcial e fixou 30 dias a contar da publicação. A planilha anterior, até 19/12/2022, já havia sido disponibilizada durante o recurso. Não foi localizado comprovante público do cumprimento quanto às notas fiscais ou à planilha dos dias restantes.
+Como usar: Quando o órgão invocar trabalhos adicionais por documentos em papel, peça acesso aos originais por agendamento e cópia das folhas identificadas, com ocultação dos dados protegidos. Se a negativa se apoiar em sigilo por segurança ligado ao mandato, pergunte quando vence e recorra se ele já tiver vencido.
+Íntegra: https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/02/mais-sete-recursos-sobre-sigilos-a-informacoes-publicas-sao-analisados-pela-cgu/parecer-5.pdf

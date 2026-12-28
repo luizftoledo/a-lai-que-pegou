@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-21T08:00:01.500912+00:00",
+  "last_run": "2026-12-28T08:03:54.631760+00:00",
   "last_run_status": "success",
   "last_run_note": "5 pedidos e 1 precedentes verificados",
   "schedule": "semanal, às segundas 08:00 Europe/London, desde 05/10/2026",
@@ -156,7 +156,16 @@
       "em_destaque": "A parcela do paradesporto na captação incentivada, a expansão dos registros dos conselhos tutelares em SC, a formalização do plano contra o trabalho escravo, as pontes de Candelária e os recursos de pesquisa no setor elétrico.",
       "e_mais": 4,
       "precedentes": 1
+    },
+    {
+      "numero": 18,
+      "data": "2026-12-28",
+      "file": "edicoes/2026-12-28.html",
+      "titulo": "Polícia Federal registra 92 cadastros no sistema de proteção infantil online",
+      "em_destaque": "O primeiro retrato localizado dos cadastros no sistema de proteção infantil da Polícia Federal depois do prazo inicial. A edição acompanha também as autorizações de cultivo de cannabis, as prisões em uma operação na Terra Yanomami, um repasse para Macapá e as receitas com royalties de uma universidade federal.",
+      "e_mais": 4,
+      "precedentes": 1
     }
   ],
-  "last_run_date": "2026-12-21"
+  "last_run_date": "2026-12-28"
 }
